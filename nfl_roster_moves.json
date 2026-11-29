@@ -1,10 +1,10 @@
 {
-  "timestamp_cst": "2026-11-26 22:26:09 CST",
+  "timestamp_cst": "2026-11-29 04:59:57 CST",
   "new_team_adaptation_factor": 0.85,
   "total_moves": 4,
   "moves": [
     {
-      "Timestamp_CST": "2026-11-26 22:26:09 CST",
+      "Timestamp_CST": "2026-11-29 04:59:57 CST",
       "Player": "A. Rodgers",
       "Pos": "QB",
       "Equipo_Prev": "PIT",
@@ -20,7 +20,7 @@
       "player_key": "A_RODGERS"
     },
     {
-      "Timestamp_CST": "2026-11-26 22:26:09 CST",
+      "Timestamp_CST": "2026-11-29 04:59:57 CST",
       "Player": "D. Jones",
       "Pos": "QB",
       "Equipo_Prev": "IND",
@@ -36,7 +36,7 @@
       "player_key": "D_JONES"
     },
     {
-      "Timestamp_CST": "2026-11-26 22:26:09 CST",
+      "Timestamp_CST": "2026-11-29 04:59:57 CST",
       "Player": "J. Downs",
       "Pos": "WR",
       "Equipo_Prev": "IND",
@@ -52,7 +52,7 @@
       "player_key": "J_DOWNS"
     },
     {
-      "Timestamp_CST": "2026-11-26 22:26:09 CST",
+      "Timestamp_CST": "2026-11-29 04:59:57 CST",
       "Player": "K. Cousins",
       "Pos": "QB",
       "Equipo_Prev": "LV",
@@ -71,7 +71,7 @@
   "by_prev_team": {
     "PIT": [
       {
-        "Timestamp_CST": "2026-11-26 22:26:09 CST",
+        "Timestamp_CST": "2026-11-29 04:59:57 CST",
         "Player": "A. Rodgers",
         "Pos": "QB",
         "Equipo_Prev": "PIT",
@@ -89,7 +89,7 @@
     ],
     "IND": [
       {
-        "Timestamp_CST": "2026-11-26 22:26:09 CST",
+        "Timestamp_CST": "2026-11-29 04:59:57 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -105,7 +105,7 @@
         "player_key": "D_JONES"
       },
       {
-        "Timestamp_CST": "2026-11-26 22:26:09 CST",
+        "Timestamp_CST": "2026-11-29 04:59:57 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -123,7 +123,7 @@
     ],
     "LV": [
       {
-        "Timestamp_CST": "2026-11-26 22:26:09 CST",
+        "Timestamp_CST": "2026-11-29 04:59:57 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -143,7 +143,7 @@
   "by_current_team": {
     "KC": [
       {
-        "Timestamp_CST": "2026-11-26 22:26:09 CST",
+        "Timestamp_CST": "2026-11-29 04:59:57 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -161,7 +161,7 @@
     ],
     "MIN": [
       {
-        "Timestamp_CST": "2026-11-26 22:26:09 CST",
+        "Timestamp_CST": "2026-11-29 04:59:57 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -204,19 +204,18 @@
     "MIN": [
       "Alta: K. Cousins (QB, ex-LV · 85%)"
     ],
-    "NE": [],
+    "NE": [
+      "FIRMA_ALTA: Activated G Alijah Vera-Tucker from injured reserve. Placed WR A.J. Bro..."
+    ],
     "NO": [],
     "NYG": [],
     "NYJ": [],
     "PHI": [],
     "ARI": [],
     "PIT": [
-      "Baja: A. Rodgers (QB -> FA)",
-      "CORTE_FA: Released QB Aaron Rodgers."
+      "Baja: A. Rodgers (QB -> FA)"
     ],
-    "LAC": [
-      "FIRMA_ALTA: Claimed DB Avery Smith off waivers from Seattle."
-    ],
+    "LAC": [],
     "SF": [],
     "SEA": [],
     "TB": [],
@@ -228,28 +227,64 @@
   },
   "recent_espn_transactions": [
     {
-      "team": "TEN",
-      "date": "2026-11-26T08:00Z",
+      "team": "ATL",
+      "date": "2026-11-28T08:00Z",
       "type": "CORTE_FA",
-      "description": "Waived DE Tanoh Kpassagnon."
+      "description": "Released QB Tua Tagovailoa. Signed DB Delarrin Turner-Yell to the active roster. Elevated G Kam Dewberry and RB Jam Miller."
     },
     {
-      "team": "ARI",
-      "date": "2026-11-25T08:00Z",
-      "type": "FIRMA_ALTA",
-      "description": "Claimed QB Kedon Slovis off waivers from Baltimore."
-    },
-    {
-      "team": "PIT",
-      "date": "2026-11-25T08:00Z",
+      "team": "CIN",
+      "date": "2026-11-28T08:00Z",
       "type": "CORTE_FA",
-      "description": "Released QB Aaron Rodgers."
+      "description": "Activated WR Andrei Iosivas from injured reserve. Waived S Russ Yeast."
     },
     {
-      "team": "LAC",
-      "date": "2026-11-25T08:00Z",
+      "team": "DEN",
+      "date": "2026-11-28T08:00Z",
+      "type": "CORTE_FA",
+      "description": "Waived RB Cody Schrader."
+    },
+    {
+      "team": "IND",
+      "date": "2026-11-28T08:00Z",
+      "type": "CORTE_FA",
+      "description": "Waived CB Kenneth Harris. Activated CB Cam Taylor-Britt. Elevated RB Davon Booth."
+    },
+    {
+      "team": "MIA",
+      "date": "2026-11-28T08:00Z",
       "type": "FIRMA_ALTA",
-      "description": "Claimed DB Avery Smith off waivers from Seattle."
+      "description": "Activated Ronnie Harrison Jr. from injured reserve. Elevated DL Matthew Butler and K Daniel Carlson."
+    },
+    {
+      "team": "NE",
+      "date": "2026-11-28T08:00Z",
+      "type": "FIRMA_ALTA",
+      "description": "Activated G Alijah Vera-Tucker from injured reserve. Placed WR A.J. Brown on injured reserve. Elevated DT Eric Gregory."
+    },
+    {
+      "team": "NYJ",
+      "date": "2026-11-28T08:00Z",
+      "type": "FIRMA_ALTA",
+      "description": "Activated DT T'Vondre Sweat from injured reserve."
+    },
+    {
+      "team": "SF",
+      "date": "2026-11-28T08:00Z",
+      "type": "CORTE_FA",
+      "description": "Waived LB Tatum Bethune. Activated T Austen Pleasants from injured reserve."
+    },
+    {
+      "team": "WAS",
+      "date": "2026-11-28T08:00Z",
+      "type": "CORTE_FA",
+      "description": "Waived DT D.J. Davidson from the reserve/retired list."
+    },
+    {
+      "team": "BAL",
+      "date": "2026-11-28T08:00Z",
+      "type": "FIRMA_ALTA",
+      "description": "Signed WR Gage Larvadain and TE Nick Vannett to the active roster. Elevated DB Rayshawn Jenkins and DT David Olajiga."
     }
   ]
 }
