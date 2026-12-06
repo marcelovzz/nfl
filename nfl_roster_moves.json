@@ -1,10 +1,10 @@
 {
-  "timestamp_cst": "2026-12-04 05:11:10 CST",
+  "timestamp_cst": "2026-12-06 00:23:17 CST",
   "new_team_adaptation_factor": 0.85,
   "total_moves": 5,
   "moves": [
     {
-      "Timestamp_CST": "2026-12-04 05:11:10 CST",
+      "Timestamp_CST": "2026-12-06 00:23:17 CST",
       "Player": "A. Rodgers",
       "Pos": "QB",
       "Equipo_Prev": "PIT",
@@ -20,7 +20,7 @@
       "player_key": "A_RODGERS"
     },
     {
-      "Timestamp_CST": "2026-12-04 05:11:10 CST",
+      "Timestamp_CST": "2026-12-06 00:23:17 CST",
       "Player": "D. Jones",
       "Pos": "QB",
       "Equipo_Prev": "IND",
@@ -36,7 +36,7 @@
       "player_key": "D_JONES"
     },
     {
-      "Timestamp_CST": "2026-12-04 05:11:10 CST",
+      "Timestamp_CST": "2026-12-06 00:23:17 CST",
       "Player": "J. Downs",
       "Pos": "WR",
       "Equipo_Prev": "IND",
@@ -52,7 +52,7 @@
       "player_key": "J_DOWNS"
     },
     {
-      "Timestamp_CST": "2026-12-04 05:11:10 CST",
+      "Timestamp_CST": "2026-12-06 00:23:17 CST",
       "Player": "K. Cousins",
       "Pos": "QB",
       "Equipo_Prev": "LV",
@@ -68,7 +68,7 @@
       "player_key": "K_COUSINS"
     },
     {
-      "Timestamp_CST": "2026-12-04 05:11:10 CST",
+      "Timestamp_CST": "2026-12-06 00:23:17 CST",
       "Player": "J.K. Dobbins",
       "Pos": "RB",
       "Equipo_Prev": "DEN",
@@ -87,7 +87,7 @@
   "by_prev_team": {
     "PIT": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "A. Rodgers",
         "Pos": "QB",
         "Equipo_Prev": "PIT",
@@ -105,7 +105,7 @@
     ],
     "IND": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -121,7 +121,7 @@
         "player_key": "D_JONES"
       },
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -139,7 +139,7 @@
     ],
     "LV": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -157,7 +157,7 @@
     ],
     "DEN": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -177,7 +177,7 @@
   "by_current_team": {
     "ATL": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -195,7 +195,7 @@
     ],
     "KC": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -213,7 +213,7 @@
     ],
     "MIN": [
       {
-        "Timestamp_CST": "2026-12-04 05:11:10 CST",
+        "Timestamp_CST": "2026-12-06 00:23:17 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -273,7 +273,9 @@
     "LAC": [],
     "SF": [],
     "SEA": [],
-    "TB": [],
+    "TB": [
+      "FIRMA_ALTA: Signed RB Josh Williams to the active roster."
+    ],
     "WAS": [],
     "CAR": [],
     "JAX": [],
@@ -281,6 +283,18 @@
     "HOU": []
   },
   "recent_espn_transactions": [
+    {
+      "team": "DEN",
+      "date": "2026-12-04T08:00Z",
+      "type": "FIRMA_ALTA",
+      "description": "Signed CB Ja'Quan McMillian to a four-year contract extension."
+    },
+    {
+      "team": "TB",
+      "date": "2026-12-04T08:00Z",
+      "type": "FIRMA_ALTA",
+      "description": "Signed RB Josh Williams to the active roster."
+    },
     {
       "team": "CIN",
       "date": "2026-12-03T08:00Z",
@@ -298,12 +312,6 @@
       "date": "2026-12-02T08:00Z",
       "type": "CORTE_FA",
       "description": "Designated RB RJ Harvey to return from injured reserve. Waived RB J.K. Dobbins with a non-injury settlement."
-    },
-    {
-      "team": "NYG",
-      "date": "2026-12-02T08:00Z",
-      "type": "FIRMA_ALTA",
-      "description": "Claimed LB Von Miller off waivers from Dallas. Designated RB Tyrone Tracy to return from injured reserve. Placed DB Tavierre Thomas on injured reserve."
     }
   ]
 }
