@@ -1,10 +1,10 @@
 {
-  "timestamp_cst": "2026-12-18 22:41:12 CST",
+  "timestamp_cst": "2026-12-20 11:52:46 CST",
   "new_team_adaptation_factor": 0.85,
-  "total_moves": 6,
+  "total_moves": 5,
   "moves": [
     {
-      "Timestamp_CST": "2026-12-18 22:41:12 CST",
+      "Timestamp_CST": "2026-12-20 11:52:46 CST",
       "Player": "A. Rodgers",
       "Pos": "QB",
       "Equipo_Prev": "PIT",
@@ -20,7 +20,7 @@
       "player_key": "A_RODGERS"
     },
     {
-      "Timestamp_CST": "2026-12-18 22:41:12 CST",
+      "Timestamp_CST": "2026-12-20 11:52:46 CST",
       "Player": "D. Jones",
       "Pos": "QB",
       "Equipo_Prev": "IND",
@@ -36,7 +36,7 @@
       "player_key": "D_JONES"
     },
     {
-      "Timestamp_CST": "2026-12-18 22:41:12 CST",
+      "Timestamp_CST": "2026-12-20 11:52:46 CST",
       "Player": "J. Downs",
       "Pos": "WR",
       "Equipo_Prev": "IND",
@@ -52,7 +52,7 @@
       "player_key": "J_DOWNS"
     },
     {
-      "Timestamp_CST": "2026-12-18 22:41:12 CST",
+      "Timestamp_CST": "2026-12-20 11:52:46 CST",
       "Player": "K. Cousins",
       "Pos": "QB",
       "Equipo_Prev": "LV",
@@ -68,7 +68,7 @@
       "player_key": "K_COUSINS"
     },
     {
-      "Timestamp_CST": "2026-12-18 22:41:12 CST",
+      "Timestamp_CST": "2026-12-20 11:52:46 CST",
       "Player": "J.K. Dobbins",
       "Pos": "RB",
       "Equipo_Prev": "DEN",
@@ -82,28 +82,12 @@
       "TD_Rate": 0.315,
       "Detalle_ESPN": "Detectado en roster vivo ESPN de JAX (antes DEN)",
       "player_key": "J_DOBBINS"
-    },
-    {
-      "Timestamp_CST": "2026-12-18 22:41:12 CST",
-      "Player": "D. Singletary",
-      "Pos": "RB",
-      "Equipo_Prev": "NYG",
-      "Equipo_Actual": "KC",
-      "Tipo_Movimiento": "TRASPASO_NUEVO_EQUIPO",
-      "Factor_Adaptacion": 0.85,
-      "Role_Share_Base": 0.45,
-      "Baseline_Yds": 47.0,
-      "Catch_Rate": 0.78,
-      "Yds_Per_Unit": 4.2,
-      "TD_Rate": 0.32,
-      "Detalle_ESPN": "Detectado en roster vivo ESPN de KC (antes NYG)",
-      "player_key": "D_SINGLETARY"
     }
   ],
   "by_prev_team": {
     "PIT": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "A. Rodgers",
         "Pos": "QB",
         "Equipo_Prev": "PIT",
@@ -121,7 +105,7 @@
     ],
     "IND": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -137,7 +121,7 @@
         "player_key": "D_JONES"
       },
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -155,7 +139,7 @@
     ],
     "LV": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -173,7 +157,7 @@
     ],
     "DEN": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -188,30 +172,12 @@
         "Detalle_ESPN": "Detectado en roster vivo ESPN de JAX (antes DEN)",
         "player_key": "J_DOBBINS"
       }
-    ],
-    "NYG": [
-      {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
-        "Player": "D. Singletary",
-        "Pos": "RB",
-        "Equipo_Prev": "NYG",
-        "Equipo_Actual": "KC",
-        "Tipo_Movimiento": "TRASPASO_NUEVO_EQUIPO",
-        "Factor_Adaptacion": 0.85,
-        "Role_Share_Base": 0.45,
-        "Baseline_Yds": 47.0,
-        "Catch_Rate": 0.78,
-        "Yds_Per_Unit": 4.2,
-        "TD_Rate": 0.32,
-        "Detalle_ESPN": "Detectado en roster vivo ESPN de KC (antes NYG)",
-        "player_key": "D_SINGLETARY"
-      }
     ]
   },
   "by_current_team": {
     "ATL": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -229,7 +195,7 @@
     ],
     "KC": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -243,27 +209,11 @@
         "TD_Rate": 0.255,
         "Detalle_ESPN": "Detectado en roster vivo ESPN de KC (antes IND)",
         "player_key": "J_DOWNS"
-      },
-      {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
-        "Player": "D. Singletary",
-        "Pos": "RB",
-        "Equipo_Prev": "NYG",
-        "Equipo_Actual": "KC",
-        "Tipo_Movimiento": "TRASPASO_NUEVO_EQUIPO",
-        "Factor_Adaptacion": 0.85,
-        "Role_Share_Base": 0.45,
-        "Baseline_Yds": 47.0,
-        "Catch_Rate": 0.78,
-        "Yds_Per_Unit": 4.2,
-        "TD_Rate": 0.32,
-        "Detalle_ESPN": "Detectado en roster vivo ESPN de KC (antes NYG)",
-        "player_key": "D_SINGLETARY"
       }
     ],
     "MIN": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -281,7 +231,7 @@
     ],
     "JAX": [
       {
-        "Timestamp_CST": "2026-12-18 22:41:12 CST",
+        "Timestamp_CST": "2026-12-20 11:52:46 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -313,16 +263,13 @@
     ],
     "DET": [],
     "GB": [],
-    "TEN": [
-      "CORTE_FA: Designated G Peter Skoronski, LB James Williams Sr. and P Tommy Townsen..."
-    ],
+    "TEN": [],
     "IND": [
       "Baja: D. Jones (QB -> ATL)",
       "Baja: J. Downs (WR -> KC)"
     ],
     "KC": [
-      "Alta: J. Downs (WR, ex-IND · 85%)",
-      "Alta: D. Singletary (RB, ex-NYG · 85%)"
+      "Alta: J. Downs (WR, ex-IND · 85%)"
     ],
     "LV": [
       "Baja: K. Cousins (QB -> MIN)"
@@ -334,10 +281,10 @@
     ],
     "NE": [],
     "NO": [],
-    "NYG": [
-      "Baja: D. Singletary (RB -> KC)"
+    "NYG": [],
+    "NYJ": [
+      "FIRMA_ALTA: Activated LB Marcelino McCrary-Ball and OL Max Mitchell from injured re..."
     ],
-    "NYJ": [],
     "PHI": [],
     "ARI": [],
     "PIT": [
@@ -357,22 +304,16 @@
   },
   "recent_espn_transactions": [
     {
+      "team": "NYJ",
+      "date": "2026-12-19T08:00Z",
+      "type": "FIRMA_ALTA",
+      "description": "Activated LB Marcelino McCrary-Ball and OL Max Mitchell from injured reserve."
+    },
+    {
       "team": "ATL",
       "date": "2026-12-18T08:00Z",
       "type": "CORTE_FA",
       "description": "Released WR Beaux Collins."
-    },
-    {
-      "team": "TEN",
-      "date": "2026-12-16T08:00Z",
-      "type": "CORTE_FA",
-      "description": "Designated G Peter Skoronski, LB James Williams Sr. and P Tommy Townsend to return from injured reserve. Waived DB Jaylon Jones."
-    },
-    {
-      "team": "MIA",
-      "date": "2026-12-16T08:00Z",
-      "type": "CORTE_FA",
-      "description": "Waived WR Jared Wayne."
     }
   ]
 }
