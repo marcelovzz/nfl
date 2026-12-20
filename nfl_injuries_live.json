@@ -1,111 +1,111 @@
 {
-  "timestamp_cst": "2026-12-20 11:52:45 CST",
-  "semana": 15,
+  "timestamp_cst": "2026-12-20 14:19:04 CST",
+  "semana": 10,
   "weather_by_matchup": {
     "MIA @ GB": {
       "home_abbr": "GB",
       "stadium": "Lambeau Field",
       "roof": "OUTDOOR",
-      "temp_c": 3.4,
-      "temp_f": 38.1,
-      "wind_kmh": 16.6,
-      "wind_mph": 10.3,
-      "precip_prob": 29.0,
+      "temp_c": 1.5,
+      "temp_f": 34.7,
+      "wind_kmh": 7.8,
+      "wind_mph": 4.8,
+      "precip_prob": 23.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 38°F (3°C) · Viento 10 mph (17 km/h) · Lluvia 29%"
+      "resumen_clima": "Abierto · 35°F (2°C) · Viento 5 mph (8 km/h) · Lluvia 23%"
     },
     "IND @ TEN": {
       "home_abbr": "TEN",
       "stadium": "Nissan Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 12.6,
-      "temp_f": 54.7,
-      "wind_kmh": 12.6,
-      "wind_mph": 7.8,
+      "temp_c": 14.4,
+      "temp_f": 57.9,
+      "wind_kmh": 13.0,
+      "wind_mph": 8.1,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 55°F (13°C) · Viento 8 mph (13 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 58°F (14°C) · Viento 8 mph (13 km/h) · Lluvia 0%"
     },
     "CLE @ NYG": {
       "home_abbr": "NYG",
       "stadium": "MetLife Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 6.0,
-      "temp_f": 42.8,
-      "wind_kmh": 17.9,
-      "wind_mph": 11.1,
+      "temp_c": 6.4,
+      "temp_f": 43.5,
+      "wind_kmh": 15.9,
+      "wind_mph": 9.9,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 43°F (6°C) · Viento 11 mph (18 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 44°F (6°C) · Viento 10 mph (16 km/h) · Lluvia 0%"
     },
     "BAL @ PIT": {
       "home_abbr": "PIT",
       "stadium": "Acrisure Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 6.1,
-      "temp_f": 43.0,
-      "wind_kmh": 14.0,
-      "wind_mph": 8.7,
-      "precip_prob": 3.0,
+      "temp_c": 6.3,
+      "temp_f": 43.3,
+      "wind_kmh": 11.5,
+      "wind_mph": 7.1,
+      "precip_prob": 2.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 43°F (6°C) · Viento 9 mph (14 km/h) · Lluvia 3%"
+      "resumen_clima": "Abierto · 43°F (6°C) · Viento 7 mph (12 km/h) · Lluvia 2%"
     },
     "NO @ TB": {
       "home_abbr": "TB",
       "stadium": "Raymond James Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 18.2,
-      "temp_f": 64.8,
-      "wind_kmh": 11.6,
-      "wind_mph": 7.2,
+      "temp_c": 19.4,
+      "temp_f": 66.9,
+      "wind_kmh": 11.5,
+      "wind_mph": 7.1,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 65°F (18°C) · Viento 7 mph (12 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 67°F (19°C) · Viento 7 mph (12 km/h) · Lluvia 0%"
     },
     "ATL @ WAS": {
       "home_abbr": "WAS",
       "stadium": "Northwest Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 7.3,
-      "temp_f": 45.1,
-      "wind_kmh": 10.7,
-      "wind_mph": 6.6,
-      "precip_prob": 1.0,
-      "clima_adverso": false,
-      "ajuste_total_pts": 0.0,
-      "pass_rate_multiplier": 1.0,
-      "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 45°F (7°C) · Viento 7 mph (11 km/h) · Lluvia 1%"
-    },
-    "CIN @ CAR": {
-      "home_abbr": "CAR",
-      "stadium": "Bank of America Stadium",
-      "roof": "OUTDOOR",
-      "temp_c": 8.0,
-      "temp_f": 46.4,
-      "wind_kmh": 14.6,
-      "wind_mph": 9.1,
+      "temp_c": 7.0,
+      "temp_f": 44.6,
+      "wind_kmh": 11.9,
+      "wind_mph": 7.4,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 46°F (8°C) · Viento 9 mph (15 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 45°F (7°C) · Viento 7 mph (12 km/h) · Lluvia 0%"
+    },
+    "CIN @ CAR": {
+      "home_abbr": "CAR",
+      "stadium": "Bank of America Stadium",
+      "roof": "OUTDOOR",
+      "temp_c": 9.3,
+      "temp_f": 48.7,
+      "wind_kmh": 8.4,
+      "wind_mph": 5.2,
+      "precip_prob": 0.0,
+      "clima_adverso": false,
+      "ajuste_total_pts": 0.0,
+      "pass_rate_multiplier": 1.0,
+      "pass_yds_multiplier": 1.0,
+      "resumen_clima": "Abierto · 49°F (9°C) · Viento 5 mph (8 km/h) · Lluvia 0%"
     },
     "JAX @ HOU": {
       "home_abbr": "HOU",
@@ -201,55 +201,55 @@
       "home_abbr": "PHI",
       "stadium": "Lincoln Financial Field",
       "roof": "OUTDOOR",
-      "temp_c": 5.2,
-      "temp_f": 41.4,
-      "wind_kmh": 14.6,
-      "wind_mph": 9.1,
+      "temp_c": 6.1,
+      "temp_f": 43.0,
+      "wind_kmh": 14.0,
+      "wind_mph": 8.7,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 41°F (5°C) · Viento 9 mph (15 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 43°F (6°C) · Viento 9 mph (14 km/h) · Lluvia 0%"
     },
     "CHI @ BUF": {
       "home_abbr": "BUF",
       "stadium": "Highmark Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 5.8,
-      "temp_f": 42.4,
-      "wind_kmh": 28.7,
-      "wind_mph": 17.8,
+      "temp_c": 5.2,
+      "temp_f": 41.4,
+      "wind_kmh": 26.2,
+      "wind_mph": 16.3,
       "precip_prob": 2.0,
       "clima_adverso": true,
-      "ajuste_total_pts": -2.92,
+      "ajuste_total_pts": -2.7,
       "pass_rate_multiplier": 0.94,
       "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 42°F (6°C) · Viento 18 mph (29 km/h) · Lluvia 2% ⚠️ Viento/Lluvia"
+      "resumen_clima": "Abierto · 41°F (5°C) · Viento 16 mph (26 km/h) · Lluvia 2% ⚠️ Viento/Lluvia"
     },
     "NE @ KC": {
       "home_abbr": "KC",
       "stadium": "GEHA Field at Arrowhead",
       "roof": "OUTDOOR",
-      "temp_c": 14.2,
-      "temp_f": 57.6,
-      "wind_kmh": 18.8,
-      "wind_mph": 11.7,
+      "temp_c": 14.3,
+      "temp_f": 57.7,
+      "wind_kmh": 19.7,
+      "wind_mph": 12.2,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 58°F (14°C) · Viento 12 mph (19 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 58°F (14°C) · Viento 12 mph (20 km/h) · Lluvia 0%"
     }
   },
   "roster_moves": {
-    "timestamp_cst": "2026-12-20 11:52:46 CST",
+    "timestamp_cst": "2026-12-20 14:19:04 CST",
     "new_team_adaptation_factor": 0.85,
     "total_moves": 5,
     "moves": [
       {
-        "Timestamp_CST": "2026-12-20 11:52:46 CST",
+        "Timestamp_CST": "2026-12-20 14:19:04 CST",
         "Player": "A. Rodgers",
         "Pos": "QB",
         "Equipo_Prev": "PIT",
@@ -265,7 +265,7 @@
         "player_key": "A_RODGERS"
       },
       {
-        "Timestamp_CST": "2026-12-20 11:52:46 CST",
+        "Timestamp_CST": "2026-12-20 14:19:04 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -281,7 +281,7 @@
         "player_key": "D_JONES"
       },
       {
-        "Timestamp_CST": "2026-12-20 11:52:46 CST",
+        "Timestamp_CST": "2026-12-20 14:19:04 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -297,7 +297,7 @@
         "player_key": "J_DOWNS"
       },
       {
-        "Timestamp_CST": "2026-12-20 11:52:46 CST",
+        "Timestamp_CST": "2026-12-20 14:19:04 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -313,7 +313,7 @@
         "player_key": "K_COUSINS"
       },
       {
-        "Timestamp_CST": "2026-12-20 11:52:46 CST",
+        "Timestamp_CST": "2026-12-20 14:19:04 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -332,7 +332,7 @@
     "by_prev_team": {
       "PIT": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "A. Rodgers",
           "Pos": "QB",
           "Equipo_Prev": "PIT",
@@ -350,7 +350,7 @@
       ],
       "IND": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -366,7 +366,7 @@
           "player_key": "D_JONES"
         },
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -384,7 +384,7 @@
       ],
       "LV": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -402,7 +402,7 @@
       ],
       "DEN": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -422,7 +422,7 @@
     "by_current_team": {
       "ATL": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -440,7 +440,7 @@
       ],
       "KC": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -458,7 +458,7 @@
       ],
       "MIN": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -476,7 +476,7 @@
       ],
       "JAX": [
         {
-          "Timestamp_CST": "2026-12-20 11:52:46 CST",
+          "Timestamp_CST": "2026-12-20 14:19:04 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -567,39 +567,15 @@
       "injuries": [
         {
           "team": "ARI",
-          "player": "Carson Beck",
-          "short_name": "Carson Beck",
-          "pos": "QB",
-          "pos_group": "QB",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
-          "comment": "event_summary:401873135",
-          "canonical_key": "ARI_C_BECK",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "ARI",
-          "player": "Jeremiyah Love",
-          "short_name": "Jeremiyah Love",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873135",
-          "canonical_key": "ARI_J_LOVE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "ARI",
           "player": "Wydett Williams Jr.",
           "short_name": "Wydett Williams Jr.",
           "pos": "S",
           "pos_group": "CB",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873135",
           "canonical_key": "ARI_W_WILLIAMS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "ARI",
@@ -607,28 +583,52 @@
           "short_name": "Teagan Quitoriano",
           "pos": "TE",
           "pos_group": "TE",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873135",
           "canonical_key": "ARI_T_QUITORIANO",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "ARI",
-          "player": "James Conner",
-          "short_name": "James Conner",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Injured Reserve",
+          "player": "Josh Johnson",
+          "short_name": "Josh Johnson",
+          "pos": "QB",
+          "pos_group": "QB",
+          "raw_status": "Out",
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873135",
-          "canonical_key": "ARI_J_CONNER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "ARI_J_JOHNSON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "ARI",
+          "player": "Riley Wilson",
+          "short_name": "Riley Wilson",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873135",
+          "canonical_key": "ARI_R_WILSON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "ARI",
+          "player": "Jared Harrison-Hunte",
+          "short_name": "Jared Harrison-Hunte",
+          "pos": "DE",
+          "pos_group": "EDGE",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873135",
+          "canonical_key": "ARI_J_HUNTE",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "ARI",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Kedon Slovis",
         "qb1_base": "G. Minshew",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -1065,6 +1065,18 @@
       "injuries": [
         {
           "team": "ATL",
+          "player": "Drake London",
+          "short_name": "Drake London",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873127",
+          "canonical_key": "ATL_D_LONDON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "ATL",
           "player": "Olamide Zaccheaus",
           "short_name": "Olamide Zaccheaus",
           "pos": "WR",
@@ -1073,7 +1085,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "ATL_O_ZACCHEAUS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "ATL",
@@ -1085,7 +1097,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "ATL_C_WILLIAMS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "ATL",
@@ -1097,7 +1109,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "ATL_J_STRAND",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "ATL",
@@ -1109,43 +1121,41 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "ATL_R_LONGERBEAM",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "ATL",
-          "player": "Jam Miller",
-          "short_name": "Jam Miller",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873127",
-          "canonical_key": "ATL_J_MILLER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "ATL",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Andy Dalton",
         "qb1_base": "M. Penix Jr.",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [],
+        "wr1_te1_out_players": [
+          "Drake London"
+        ],
         "ol_out_count": 0,
         "def_key_out_count": 0,
-        "recien_activados": [
-          "Bijan Robinson (RB1)",
-          "Brian Robinson Jr. (RB2)"
+        "recien_activados": [],
+        "bajas_out_doubtful": [
+          "Drake London (WR1 - OUT)"
         ],
-        "bajas_out_doubtful": [],
         "questionable_gtd": [],
-        "bajas_top3_pills": [],
+        "bajas_top3_pills": [
+          {
+            "priority": 2,
+            "player": "Drake London",
+            "slot": "WR1",
+            "badge": "OUT",
+            "raw_status": "Out",
+            "text": "Drake London (WR1 - OUT)"
+          }
+        ],
         "traspasos_altas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "D. Jones",
             "Pos": "QB",
             "Equipo_Prev": "IND",
@@ -1183,8 +1193,8 @@
             "pos": "RB",
             "player": "Bijan Robinson",
             "backup": "Brian Robinson Jr.",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "ATL_B_ROBINSON",
             "player_key": "B_ROBINSON",
             "full_clean": "BIJAN ROBINSON"
@@ -1194,8 +1204,8 @@
             "pos": "RB",
             "player": "Brian Robinson Jr.",
             "backup": "Khalil Herbert",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "ATL_B_ROBINSON",
             "player_key": "B_ROBINSON",
             "full_clean": "BRIAN ROBINSON"
@@ -1205,8 +1215,8 @@
             "pos": "WR",
             "player": "Drake London",
             "backup": "Chris Blair",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "ATL_D_LONDON",
             "player_key": "D_LONDON",
             "full_clean": "DRAKE LONDON"
@@ -1273,8 +1283,8 @@
             "pos": "RB",
             "player": "Bijan Robinson",
             "backup": "Brian Robinson Jr.",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "ATL_B_ROBINSON",
             "player_key": "B_ROBINSON",
             "full_clean": "BIJAN ROBINSON"
@@ -1284,8 +1294,8 @@
             "pos": "RB",
             "player": "Brian Robinson Jr.",
             "backup": "Khalil Herbert",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "ATL_B_ROBINSON",
             "player_key": "B_ROBINSON",
             "full_clean": "BRIAN ROBINSON"
@@ -1295,8 +1305,8 @@
             "pos": "WR",
             "player": "Drake London",
             "backup": "Chris Blair",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "ATL_D_LONDON",
             "player_key": "D_LONDON",
             "full_clean": "DRAKE LONDON"
@@ -1448,27 +1458,27 @@
             "slot": "RB1",
             "position": "RB",
             "player_name": "Bijan Robinson",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: INJURED RESERVE)",
-            "detail": "Activated (Prev: INJURED RESERVE)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "RB2",
             "position": "RB",
             "player_name": "Brian Robinson Jr.",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: INJURED RESERVE)",
-            "detail": "Activated (Prev: INJURED RESERVE)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "WR1",
             "position": "WR",
             "player_name": "Drake London",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active",
-            "detail": "Active",
+            "status": "OUT_INACTIVO",
+            "raw_espn_status": "Out",
+            "detail": "Out",
             "recien_activado": false
           },
           {
@@ -1594,7 +1604,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "BAL_A_RANDALL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BAL",
@@ -1606,7 +1616,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "BAL_N_WIGGINS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BAL",
@@ -1618,7 +1628,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "BAL_A_PEEBLES",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BAL",
@@ -1630,7 +1640,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "BAL_K_MARTIN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BAL",
@@ -1642,12 +1652,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "BAL_R_JENKINS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "BAL",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Jacoby Brissett",
         "qb1_base": "J. Fagnano",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -2103,7 +2113,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873126",
           "canonical_key": "BUF_L_JACKSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BUF",
@@ -2115,7 +2125,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873126",
           "canonical_key": "BUF_G_ROUSSEAU",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BUF",
@@ -2127,7 +2137,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873126",
           "canonical_key": "BUF_T_SANDERS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BUF",
@@ -2139,7 +2149,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873126",
           "canonical_key": "BUF_K_LATU",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "BUF",
@@ -2151,12 +2161,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873126",
           "canonical_key": "BUF_J_KILGORE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "BUF",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Josh Allen",
         "qb1_base": "J. Allen",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -2621,7 +2631,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CAR_H_KING",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CAR",
@@ -2633,7 +2643,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CAR_D_LLOYD",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CAR",
@@ -2645,7 +2655,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CAR_S_HECHT",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CAR",
@@ -2657,7 +2667,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CAR_P_JONES",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CAR",
@@ -2669,12 +2679,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CAR_T_EDWARDS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "CAR",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Bryce Young",
         "qb1_base": "B. Young",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -3130,7 +3140,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873126",
           "canonical_key": "CHI_E_HICKS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CHI",
@@ -3142,7 +3152,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873126",
           "canonical_key": "CHI_D_THIENEMAN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CHI",
@@ -3154,7 +3164,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873126",
           "canonical_key": "CHI_K_GORDON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CHI",
@@ -3166,7 +3176,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873126",
           "canonical_key": "CHI_S_AHMED",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CHI",
@@ -3178,12 +3188,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873126",
           "canonical_key": "CHI_A_BOOKER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "CHI",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Caleb Williams",
         "qb1_base": "C. Williams",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -3620,6 +3630,18 @@
       "injuries": [
         {
           "team": "CIN",
+          "player": "Swayze Bozeman",
+          "short_name": "Swayze Bozeman",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873129",
+          "canonical_key": "CIN_S_BOZEMAN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "CIN",
           "player": "Mitchell Tinsley",
           "short_name": "Mitchell Tinsley",
           "pos": "WR",
@@ -3628,7 +3650,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CIN_M_TINSLEY",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CIN",
@@ -3640,7 +3662,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CIN_B_PARKER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CIN",
@@ -3652,7 +3674,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CIN_L_ROBINSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CIN",
@@ -3664,24 +3686,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873129",
           "canonical_key": "CIN_J_DAVIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "CIN",
-          "player": "Jacob Bayer",
-          "short_name": "Jacob Bayer",
-          "pos": "C",
-          "pos_group": "OL",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873129",
-          "canonical_key": "CIN_J_BAYER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "CIN",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Joe Burrow",
         "qb1_base": "J. Burrow",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -4118,6 +4128,30 @@
       "injuries": [
         {
           "team": "CLE",
+          "player": "Tyson Campbell",
+          "short_name": "Tyson Campbell",
+          "pos": "CB",
+          "pos_group": "CB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873130",
+          "canonical_key": "CLE_T_CAMPBELL",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "CLE",
+          "player": "Tytus Howard",
+          "short_name": "Tytus Howard",
+          "pos": "OT",
+          "pos_group": "OL",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873130",
+          "canonical_key": "CLE_T_HOWARD",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "CLE",
           "player": "Taylen Green",
           "short_name": "Taylen Green",
           "pos": "QB",
@@ -4126,7 +4160,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "CLE_T_GREEN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CLE",
@@ -4138,7 +4172,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "CLE_I_BOND",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "CLE",
@@ -4150,58 +4184,36 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "CLE_T_PRIDE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "CLE",
-          "player": "Justin Jefferson",
-          "short_name": "Justin Jefferson",
-          "pos": "LB",
-          "pos_group": "LB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873130",
-          "canonical_key": "CLE_J_JEFFERSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "CLE",
-          "player": "Quinshon Judkins",
-          "short_name": "Quinshon Judkins",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873130",
-          "canonical_key": "CLE_Q_JUDKINS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "CLE",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Shedeur Sanders",
         "qb1_base": "S. Sanders",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
-        "rb1_out": true,
+        "rb1_out": false,
         "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 0,
-        "recien_activados": [],
-        "bajas_out_doubtful": [
-          "Quinshon Judkins (RB1 - OUT)"
+        "recien_activados": [
+          "Quinshon Judkins (RB1)"
         ],
-        "questionable_gtd": [],
+        "bajas_out_doubtful": [],
+        "questionable_gtd": [
+          "Tytus Howard (RT - GTD)"
+        ],
         "bajas_top3_pills": [
           {
-            "priority": 3,
-            "player": "Quinshon Judkins",
-            "slot": "RB1",
-            "badge": "OUT",
-            "raw_status": "Out",
-            "text": "Quinshon Judkins (RB1 - OUT)"
+            "priority": 20,
+            "player": "Tytus Howard",
+            "slot": "RT",
+            "badge": "GTD",
+            "raw_status": "Questionable",
+            "text": "Tytus Howard (RT - GTD)"
           }
         ],
         "traspasos_altas": [],
@@ -4224,8 +4236,8 @@
             "pos": "RB",
             "player": "Quinshon Judkins",
             "backup": "Raheim Sanders",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "CLE_Q_JUDKINS",
             "player_key": "Q_JUDKINS",
             "full_clean": "QUINSHON JUDKINS"
@@ -4314,8 +4326,8 @@
             "pos": "RB",
             "player": "Quinshon Judkins",
             "backup": "Raheim Sanders",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "CLE_Q_JUDKINS",
             "player_key": "Q_JUDKINS",
             "full_clean": "QUINSHON JUDKINS"
@@ -4435,8 +4447,8 @@
             "pos": "RT",
             "player": "Tytus Howard",
             "backup": "Dawand Jones",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_status": "Questionable",
             "canonical_key": "CLE_T_HOWARD",
             "player_key": "T_HOWARD",
             "full_clean": "TYTUS HOWARD"
@@ -4489,10 +4501,10 @@
             "slot": "RB1",
             "position": "RB",
             "player_name": "Quinshon Judkins",
-            "status": "OUT_INACTIVO",
-            "raw_espn_status": "Out",
-            "detail": "Out",
-            "recien_activado": false
+            "status": "RECIEN_ACTIVADO",
+            "raw_espn_status": "Activated (Prev: OUT)",
+            "detail": "Activated (Prev: OUT)",
+            "recien_activado": true
           },
           {
             "slot": "RB2",
@@ -4588,9 +4600,9 @@
             "slot": "RT",
             "position": "RT",
             "player_name": "Tytus Howard",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active",
-            "detail": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_espn_status": "Questionable",
+            "detail": "Questionable",
             "recien_activado": false
           },
           {
@@ -4627,90 +4639,92 @@
       "injuries": [
         {
           "team": "DAL",
+          "player": "Elijah Klein",
+          "short_name": "Elijah Klein",
+          "pos": "G",
+          "pos_group": "OL",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873136",
+          "canonical_key": "DAL_E_KLEIN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DAL",
+          "player": "Camden Brown",
+          "short_name": "Camden Brown",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873136",
+          "canonical_key": "DAL_C_BROWN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DAL",
+          "player": "Alijah Clark",
+          "short_name": "Alijah Clark",
+          "pos": "S",
+          "pos_group": "CB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873136",
+          "canonical_key": "DAL_A_CLARK",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DAL",
+          "player": "Justin Barron",
+          "short_name": "Justin Barron",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873136",
+          "canonical_key": "DAL_J_BARRON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DAL",
           "player": "Jake Ferguson",
           "short_name": "Jake Ferguson",
           "pos": "TE",
           "pos_group": "TE",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873136",
           "canonical_key": "DAL_J_FERGUSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DAL",
-          "player": "KaVontae Turpin",
-          "short_name": "KaVontae Turpin",
-          "pos": "WR",
-          "pos_group": "WR",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
-          "comment": "event_summary:401873136",
-          "canonical_key": "DAL_K_TURPIN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DAL",
-          "player": "T.J. Bass",
-          "short_name": "T.J. Bass",
-          "pos": "G",
-          "pos_group": "OL",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873136",
-          "canonical_key": "DAL_T_BASS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DAL",
-          "player": "LT Overton",
-          "short_name": "LT Overton",
-          "pos": "DT",
-          "pos_group": "EDGE",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873136",
-          "canonical_key": "DAL_L_OVERTON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DAL",
-          "player": "Malik Davis",
-          "short_name": "Malik Davis",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873136",
-          "canonical_key": "DAL_M_DAVIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "DAL",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Dak Prescott",
         "qb1_base": "D. Prescott",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [],
+        "wr1_te1_out_players": [
+          "Jake Ferguson"
+        ],
         "ol_out_count": 0,
         "def_key_out_count": 0,
         "recien_activados": [],
-        "bajas_out_doubtful": [],
-        "questionable_gtd": [
-          "Jake Ferguson (TE1 - GTD)"
+        "bajas_out_doubtful": [
+          "Jake Ferguson (TE1 - OUT)"
         ],
+        "questionable_gtd": [],
         "bajas_top3_pills": [
           {
-            "priority": 14,
+            "priority": 4,
             "player": "Jake Ferguson",
             "slot": "TE1",
-            "badge": "GTD",
-            "raw_status": "Questionable",
-            "text": "Jake Ferguson (TE1 - GTD)"
+            "badge": "OUT",
+            "raw_status": "Out",
+            "text": "Jake Ferguson (TE1 - OUT)"
           }
         ],
         "traspasos_altas": [],
@@ -4788,8 +4802,8 @@
             "pos": "TE",
             "player": "Jake Ferguson",
             "backup": "Brevyn Spann-Ford",
-            "status": "QUESTIONABLE_GTD",
-            "raw_status": "Questionable",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "DAL_J_FERGUSON",
             "player_key": "J_FERGUSON",
             "full_clean": "JAKE FERGUSON"
@@ -4878,8 +4892,8 @@
             "pos": "TE",
             "player": "Jake Ferguson",
             "backup": "Brevyn Spann-Ford",
-            "status": "QUESTIONABLE_GTD",
-            "raw_status": "Questionable",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "DAL_J_FERGUSON",
             "player_key": "J_FERGUSON",
             "full_clean": "JAKE FERGUSON"
@@ -5043,9 +5057,9 @@
             "slot": "TE1",
             "position": "TE",
             "player_name": "Jake Ferguson",
-            "status": "QUESTIONABLE_GTD",
-            "raw_espn_status": "Questionable",
-            "detail": "Questionable",
+            "status": "OUT_INACTIVO",
+            "raw_espn_status": "Out",
+            "detail": "Out",
             "recien_activado": false
           },
           {
@@ -5136,6 +5150,42 @@
       "injuries": [
         {
           "team": "DEN",
+          "player": "Sam Ehlinger",
+          "short_name": "Sam Ehlinger",
+          "pos": "QB",
+          "pos_group": "QB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873137",
+          "canonical_key": "DEN_S_EHLINGER",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DEN",
+          "player": "Taylor Rapp",
+          "short_name": "Taylor Rapp",
+          "pos": "S",
+          "pos_group": "CB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873137",
+          "canonical_key": "DEN_T_RAPP",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DEN",
+          "player": "Kage Casey",
+          "short_name": "Kage Casey",
+          "pos": "OT",
+          "pos_group": "OL",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873137",
+          "canonical_key": "DEN_K_CASEY",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "DEN",
           "player": "Jonathon Cooper",
           "short_name": "Jonathon Cooper",
           "pos": "LB",
@@ -5144,60 +5194,24 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
           "canonical_key": "DEN_J_COOPER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "DEN",
-          "player": "Caleb Lohner",
-          "short_name": "Caleb Lohner",
+          "player": "Dallen Bentley",
+          "short_name": "Dallen Bentley",
           "pos": "TE",
           "pos_group": "TE",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873137",
-          "canonical_key": "DEN_C_LOHNER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DEN",
-          "player": "Sai'vion Jones",
-          "short_name": "Sai'vion Jones",
-          "pos": "DE",
-          "pos_group": "EDGE",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873137",
-          "canonical_key": "DEN_S_JONES",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DEN",
-          "player": "Jonah Elliss",
-          "short_name": "Jonah Elliss",
-          "pos": "LB",
-          "pos_group": "LB",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873137",
-          "canonical_key": "DEN_J_ELLISS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "DEN",
-          "player": "Nick Gargiulo",
-          "short_name": "Nick Gargiulo",
-          "pos": "G",
-          "pos_group": "OL",
           "raw_status": "Out",
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
-          "canonical_key": "DEN_N_GARGIULO",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "DEN_D_BENTLEY",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "DEN",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Bo Nix",
         "qb1_base": "B. Nix",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -5225,7 +5239,7 @@
         "traspasos_altas": [],
         "traspasos_bajas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "J.K. Dobbins",
             "Pos": "RB",
             "Equipo_Prev": "DEN",
@@ -5672,7 +5686,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "DET_D_CARTER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "DET",
@@ -5684,7 +5698,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "DET_G_MANU",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "DET",
@@ -5696,7 +5710,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873138",
           "canonical_key": "DET_E_RAKESTRAW",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "DET",
@@ -5708,7 +5722,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "DET_T_LACY",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "DET",
@@ -5720,12 +5734,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "DET_T_HARPER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "DET",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Jared Goff",
         "qb1_base": "J. Goff",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -6170,7 +6184,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "GB_M_LLOYD",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "GB",
@@ -6182,7 +6196,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "GB_A_BANKS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "GB",
@@ -6194,7 +6208,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "GB_T_ARKIN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "GB",
@@ -6206,7 +6220,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "GB_D_JENNINGS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "GB",
@@ -6218,12 +6232,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "GB_J_BURTON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "GB",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Jordan Love",
         "qb1_base": "J. Love",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -6660,51 +6674,15 @@
       "injuries": [
         {
           "team": "HOU",
-          "player": "Jake Hansen",
-          "short_name": "Jake Hansen",
-          "pos": "LB",
-          "pos_group": "LB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
+          "player": "Dominique Robinson",
+          "short_name": "Dominique Robinson",
+          "pos": "DE",
+          "pos_group": "EDGE",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873132",
-          "canonical_key": "HOU_J_HANSEN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "HOU",
-          "player": "Kayshon Boutte",
-          "short_name": "Kayshon Boutte",
-          "pos": "WR",
-          "pos_group": "WR",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873132",
-          "canonical_key": "HOU_K_BOUTTE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "HOU",
-          "player": "Wyatt Teller",
-          "short_name": "Wyatt Teller",
-          "pos": "G",
-          "pos_group": "OL",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873132",
-          "canonical_key": "HOU_W_TELLER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "HOU",
-          "player": "Marlin Klein",
-          "short_name": "Marlin Klein",
-          "pos": "TE",
-          "pos_group": "TE",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873132",
-          "canonical_key": "HOU_M_KLEIN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "HOU_D_ROBINSON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "HOU",
@@ -6716,38 +6694,65 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873132",
           "canonical_key": "HOU_L_HALL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "HOU",
+          "player": "Jake Hansen",
+          "short_name": "Jake Hansen",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873132",
+          "canonical_key": "HOU_J_HANSEN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "HOU",
+          "player": "Kayshon Boutte",
+          "short_name": "Kayshon Boutte",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873132",
+          "canonical_key": "HOU_K_BOUTTE",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "HOU",
+          "player": "Wyatt Teller",
+          "short_name": "Wyatt Teller",
+          "pos": "G",
+          "pos_group": "OL",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873132",
+          "canonical_key": "HOU_W_TELLER",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "HOU",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "C.J. Stroud",
         "qb1_base": "C.J. Stroud",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [
-          "Marlin Klein"
-        ],
+        "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 1,
-        "recien_activados": [],
+        "recien_activados": [
+          "Marlin Klein (TE2)"
+        ],
         "bajas_out_doubtful": [
-          "Marlin Klein (TE2 - OUT)",
           "Jake Hansen (MLB1 - OUT)"
         ],
         "questionable_gtd": [],
         "bajas_top3_pills": [
-          {
-            "priority": 8,
-            "player": "Marlin Klein",
-            "slot": "TE2",
-            "badge": "OUT",
-            "raw_status": "Out",
-            "text": "Marlin Klein (TE2 - OUT)"
-          },
           {
             "priority": 16,
             "player": "Jake Hansen",
@@ -6843,8 +6848,8 @@
             "pos": "TE",
             "player": "Marlin Klein",
             "backup": "Foster Moreau",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "HOU_M_KLEIN",
             "player_key": "M_KLEIN",
             "full_clean": "MARLIN KLEIN"
@@ -6933,8 +6938,8 @@
             "pos": "TE",
             "player": "Marlin Klein",
             "backup": "Foster Moreau",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "HOU_M_KLEIN",
             "player_key": "M_KLEIN",
             "full_clean": "MARLIN KLEIN"
@@ -6977,8 +6982,8 @@
             "pos": "RG",
             "player": "Ed Ingram",
             "backup": "Febechi Nwaiwu",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "HOU_E_INGRAM",
             "player_key": "E_INGRAM",
             "full_clean": "ED INGRAM"
@@ -7096,10 +7101,10 @@
             "slot": "TE2",
             "position": "TE",
             "player_name": "Marlin Klein",
-            "status": "OUT_INACTIVO",
-            "raw_espn_status": "Out",
-            "detail": "Out",
-            "recien_activado": false
+            "status": "RECIEN_ACTIVADO",
+            "raw_espn_status": "Activated (Prev: OUT)",
+            "detail": "Activated (Prev: OUT)",
+            "recien_activado": true
           },
           {
             "slot": "LT",
@@ -7132,10 +7137,10 @@
             "slot": "RG",
             "position": "RG",
             "player_name": "Ed Ingram",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: OUT)",
-            "detail": "Activated (Prev: OUT)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "RT",
@@ -7180,6 +7185,42 @@
       "injuries": [
         {
           "team": "IND",
+          "player": "CJ Allen",
+          "short_name": "CJ Allen",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873131",
+          "canonical_key": "IND_C_ALLEN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "IND",
+          "player": "Grover Stewart",
+          "short_name": "Grover Stewart",
+          "pos": "DT",
+          "pos_group": "EDGE",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873131",
+          "canonical_key": "IND_G_STEWART",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "IND",
+          "player": "Justin Walley",
+          "short_name": "Justin Walley",
+          "pos": "CB",
+          "pos_group": "CB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873131",
+          "canonical_key": "IND_J_WALLEY",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "IND",
           "player": "Shane Buechele",
           "short_name": "Shane Buechele",
           "pos": "QB",
@@ -7188,7 +7229,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873131",
           "canonical_key": "IND_S_BUECHELE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "IND",
@@ -7200,78 +7241,31 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873131",
           "canonical_key": "IND_T_SMITH",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "IND",
-          "player": "Wanya Morris",
-          "short_name": "Wanya Morris",
-          "pos": "OT",
-          "pos_group": "OL",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873131",
-          "canonical_key": "IND_W_MORRIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "IND",
-          "player": "Drew Ogletree",
-          "short_name": "Drew Ogletree",
-          "pos": "TE",
-          "pos_group": "TE",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873131",
-          "canonical_key": "IND_D_OGLETREE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "IND",
-          "player": "Kenneth Harris",
-          "short_name": "Kenneth Harris",
-          "pos": "CB",
-          "pos_group": "CB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873131",
-          "canonical_key": "IND_K_HARRIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "IND",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Anthony Richardson Sr.",
         "qb1_base": "D. Jones",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [
-          "Drew Ogletree"
-        ],
+        "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 0,
-        "recien_activados": [],
-        "bajas_out_doubtful": [
-          "Drew Ogletree (TE2 - OUT)"
+        "recien_activados": [
+          "Drew Ogletree (TE2)"
         ],
+        "bajas_out_doubtful": [],
         "questionable_gtd": [],
-        "bajas_top3_pills": [
-          {
-            "priority": 8,
-            "player": "Drew Ogletree",
-            "slot": "TE2",
-            "badge": "OUT",
-            "raw_status": "Out",
-            "text": "Drew Ogletree (TE2 - OUT)"
-          }
-        ],
+        "bajas_top3_pills": [],
         "traspasos_altas": [],
         "traspasos_bajas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "D. Jones",
             "Pos": "QB",
             "Equipo_Prev": "IND",
@@ -7287,7 +7281,7 @@
             "player_key": "D_JONES"
           },
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "J. Downs",
             "Pos": "WR",
             "Equipo_Prev": "IND",
@@ -7390,8 +7384,8 @@
             "pos": "TE",
             "player": "Drew Ogletree",
             "backup": "Pharaoh Brown",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "IND_D_OGLETREE",
             "player_key": "D_OGLETREE",
             "full_clean": "DREW OGLETREE"
@@ -7480,8 +7474,8 @@
             "pos": "TE",
             "player": "Drew Ogletree",
             "backup": "Pharaoh Brown",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "IND_D_OGLETREE",
             "player_key": "D_OGLETREE",
             "full_clean": "DREW OGLETREE"
@@ -7557,8 +7551,8 @@
             "pos": "LDE",
             "player": "Arden Key",
             "backup": "Jaylahn Tuimoloau",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "IND_A_KEY",
             "player_key": "A_KEY",
             "full_clean": "ARDEN KEY"
@@ -7643,10 +7637,10 @@
             "slot": "TE2",
             "position": "TE",
             "player_name": "Drew Ogletree",
-            "status": "OUT_INACTIVO",
-            "raw_espn_status": "Out",
-            "detail": "Out",
-            "recien_activado": false
+            "status": "RECIEN_ACTIVADO",
+            "raw_espn_status": "Activated (Prev: OUT)",
+            "detail": "Activated (Prev: OUT)",
+            "recien_activado": true
           },
           {
             "slot": "LT",
@@ -7706,10 +7700,10 @@
             "slot": "EDGE1",
             "position": "LDE",
             "player_name": "Arden Key",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: OUT)",
-            "detail": "Activated (Prev: OUT)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "MLB1",
@@ -7727,6 +7721,30 @@
       "injuries": [
         {
           "team": "JAX",
+          "player": "Daniel Faalele",
+          "short_name": "Daniel Faalele",
+          "pos": "G",
+          "pos_group": "OL",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873132",
+          "canonical_key": "JAX_D_FAALELE",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "JAX",
+          "player": "LeQuint Allen Jr.",
+          "short_name": "LeQuint Allen Jr.",
+          "pos": "RB",
+          "pos_group": "RB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873132",
+          "canonical_key": "JAX_L_ALLEN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "JAX",
           "player": "CJ Williams",
           "short_name": "CJ Williams",
           "pos": "WR",
@@ -7735,7 +7753,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873132",
           "canonical_key": "JAX_C_WILLIAMS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "JAX",
@@ -7747,7 +7765,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873132",
           "canonical_key": "JAX_K_MERRIWEATHER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "JAX",
@@ -7759,54 +7777,39 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873132",
           "canonical_key": "JAX_A_REGIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "JAX",
-          "player": "Bryan Thomas Jr.",
-          "short_name": "Bryan Thomas Jr.",
-          "pos": "DE",
-          "pos_group": "EDGE",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873132",
-          "canonical_key": "JAX_B_THOMAS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "JAX",
-          "player": "Jalen McLeod",
-          "short_name": "Jalen McLeod",
-          "pos": "LB",
-          "pos_group": "LB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873132",
-          "canonical_key": "JAX_J_MCLEOD",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "JAX",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Trevor Lawrence",
         "qb1_base": "T. Lawrence",
-        "qb1_status": "RECIEN_ACTIVADO",
-        "qb1_tag": "NUEVO",
+        "qb1_status": "ACTIVO_CONFIRMADO",
+        "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
         "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 0,
-        "recien_activados": [
-          "Trevor Lawrence (QB1)"
-        ],
+        "recien_activados": [],
         "bajas_out_doubtful": [],
-        "questionable_gtd": [],
-        "bajas_top3_pills": [],
+        "questionable_gtd": [
+          "Daniel Faalele (RT - GTD)"
+        ],
+        "bajas_top3_pills": [
+          {
+            "priority": 20,
+            "player": "Daniel Faalele",
+            "slot": "RT",
+            "badge": "GTD",
+            "raw_status": "Questionable",
+            "text": "Daniel Faalele (RT - GTD)"
+          }
+        ],
         "traspasos_altas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "J.K. Dobbins",
             "Pos": "RB",
             "Equipo_Prev": "DEN",
@@ -7832,8 +7835,8 @@
             "pos": "QB",
             "player": "Trevor Lawrence",
             "backup": "Quinn Ewers",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "JAX_T_LAWRENCE",
             "player_key": "T_LAWRENCE",
             "full_clean": "TREVOR LAWRENCE"
@@ -7922,8 +7925,8 @@
             "pos": "QB",
             "player": "Trevor Lawrence",
             "backup": "Quinn Ewers",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "JAX_T_LAWRENCE",
             "player_key": "T_LAWRENCE",
             "full_clean": "TREVOR LAWRENCE"
@@ -8054,8 +8057,8 @@
             "pos": "RT",
             "player": "Daniel Faalele",
             "backup": "Wyatt Milum",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_status": "Questionable",
             "canonical_key": "JAX_D_FAALELE",
             "player_key": "D_FAALELE",
             "full_clean": "DANIEL FAALELE"
@@ -8099,10 +8102,10 @@
             "slot": "QB1",
             "position": "QB",
             "player_name": "Trevor Lawrence",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: OUT)",
-            "detail": "Activated (Prev: OUT)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "RB1",
@@ -8207,9 +8210,9 @@
             "slot": "RT",
             "position": "RT",
             "player_name": "Daniel Faalele",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active",
-            "detail": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_espn_status": "Questionable",
+            "detail": "Questionable",
             "recien_activado": false
           },
           {
@@ -8254,7 +8257,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873139",
           "canonical_key": "KC_J_MOORE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "KC",
@@ -8266,7 +8269,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873139",
           "canonical_key": "KC_L_SNEED",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "KC",
@@ -8278,7 +8281,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873139",
           "canonical_key": "KC_B_EASON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "KC",
@@ -8290,7 +8293,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873139",
           "canonical_key": "KC_J_BASSA",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "KC",
@@ -8302,12 +8305,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873139",
           "canonical_key": "KC_M_SMITH",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "KC",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Patrick Mahomes",
         "qb1_base": "P. Mahomes",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -8334,7 +8337,7 @@
         ],
         "traspasos_altas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "J. Downs",
             "Pos": "WR",
             "Equipo_Prev": "IND",
@@ -8774,18 +8777,6 @@
       "injuries": [
         {
           "team": "LA",
-          "player": "Josh Wallace",
-          "short_name": "Josh Wallace",
-          "pos": "CB",
-          "pos_group": "CB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873136",
-          "canonical_key": "LA_J_WALLACE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "LA",
           "player": "Omar Speights",
           "short_name": "Omar Speights",
           "pos": "LB",
@@ -8794,48 +8785,60 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873136",
           "canonical_key": "LA_O_SPEIGHTS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LA",
-          "player": "Myles Garrett",
-          "short_name": "Myles Garrett",
-          "pos": "DE",
-          "pos_group": "EDGE",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
-          "comment": "event_summary:401873136",
-          "canonical_key": "LA_M_GARRETT",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "LA",
-          "player": "Warren McClendon Jr.",
-          "short_name": "Warren McClendon Jr.",
-          "pos": "OT",
-          "pos_group": "OL",
-          "raw_status": "Injured Reserve",
+          "player": "Josh Wallace",
+          "short_name": "Josh Wallace",
+          "pos": "CB",
+          "pos_group": "CB",
+          "raw_status": "Out",
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873136",
-          "canonical_key": "LA_W_MCCLENDON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "LA_J_WALLACE",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LA",
-          "player": "Davante Adams",
-          "short_name": "Davante Adams",
+          "player": "Brennan Presley",
+          "short_name": "Brennan Presley",
           "pos": "WR",
           "pos_group": "WR",
-          "raw_status": "Injured Reserve",
+          "raw_status": "Out",
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873136",
-          "canonical_key": "LA_D_ADAMS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "LA_B_PRESLEY",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "LA",
+          "player": "Maximus Pulley",
+          "short_name": "Maximus Pulley",
+          "pos": "S",
+          "pos_group": "CB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873136",
+          "canonical_key": "LA_M_PULLEY",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "LA",
+          "player": "Ty Simpson",
+          "short_name": "Ty Simpson",
+          "pos": "QB",
+          "pos_group": "QB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873136",
+          "canonical_key": "LA_T_SIMPSON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "LA",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Matthew Stafford",
         "qb1_base": "M. Stafford",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -9291,7 +9294,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873124",
           "canonical_key": "LAC_D_JACKSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LAC",
@@ -9303,7 +9306,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873124",
           "canonical_key": "LAC_R_MICKENS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LAC",
@@ -9315,7 +9318,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873124",
           "canonical_key": "LAC_J_BROWNING",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LAC",
@@ -9327,7 +9330,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873124",
           "canonical_key": "LAC_T_HARRIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LAC",
@@ -9339,12 +9342,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873124",
           "canonical_key": "LAC_K_VIDAL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "LAC",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Justin Herbert",
         "qb1_base": "J. Herbert",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -9794,39 +9797,39 @@
       "injuries": [
         {
           "team": "LV",
-          "player": "Jeremy Chinn",
-          "short_name": "Jeremy Chinn",
-          "pos": "S",
-          "pos_group": "CB",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "player": "Jack Bech",
+          "short_name": "Jack Bech",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
-          "canonical_key": "LV_J_CHINN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "LV_J_BECH",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LV",
-          "player": "Darrell Luter Jr.",
-          "short_name": "Darrell Luter Jr.",
-          "pos": "CB",
-          "pos_group": "CB",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "player": "Dont'e Thornton Jr.",
+          "short_name": "Dont'e Thornton Jr.",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
-          "canonical_key": "LV_D_LUTER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "LV_D_THORNTON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LV",
-          "player": "Trey Zuhn III",
-          "short_name": "Trey Zuhn III",
-          "pos": "C",
-          "pos_group": "OL",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "player": "Carter Runyon",
+          "short_name": "Carter Runyon",
+          "pos": "TE",
+          "pos_group": "TE",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
-          "canonical_key": "LV_T_ZUHN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "LV_C_RUNYON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LV",
@@ -9834,65 +9837,58 @@
           "short_name": "JJ Pegues",
           "pos": "DT",
           "pos_group": "EDGE",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
           "canonical_key": "LV_J_PEGUES",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "LV",
-          "player": "Jack Bech",
-          "short_name": "Jack Bech",
-          "pos": "WR",
-          "pos_group": "WR",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "player": "Dalton Johnson",
+          "short_name": "Dalton Johnson",
+          "pos": "S",
+          "pos_group": "CB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873137",
-          "canonical_key": "LV_J_BECH",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "LV_D_JOHNSON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "LV",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Fernando Mendoza",
         "qb1_base": "K. Cousins",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [],
+        "wr1_te1_out_players": [
+          "Jack Bech"
+        ],
         "ol_out_count": 0,
         "def_key_out_count": 0,
         "recien_activados": [],
-        "bajas_out_doubtful": [],
-        "questionable_gtd": [
-          "Jack Bech (WR3 - GTD)",
-          "Trey Zuhn III (RG - GTD)"
+        "bajas_out_doubtful": [
+          "Jack Bech (WR3 - OUT)"
         ],
+        "questionable_gtd": [],
         "bajas_top3_pills": [
           {
-            "priority": 17,
+            "priority": 7,
             "player": "Jack Bech",
             "slot": "WR3",
-            "badge": "GTD",
-            "raw_status": "Questionable",
-            "text": "Jack Bech (WR3 - GTD)"
-          },
-          {
-            "priority": 25,
-            "player": "Trey Zuhn III",
-            "slot": "RG",
-            "badge": "GTD",
-            "raw_status": "Questionable",
-            "text": "Trey Zuhn III (RG - GTD)"
+            "badge": "OUT",
+            "raw_status": "Out",
+            "text": "Jack Bech (WR3 - OUT)"
           }
         ],
         "traspasos_altas": [],
         "traspasos_bajas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "K. Cousins",
             "Pos": "QB",
             "Equipo_Prev": "LV",
@@ -9972,8 +9968,8 @@
             "pos": "WR",
             "player": "Jack Bech",
             "backup": "Malik Benson",
-            "status": "QUESTIONABLE_GTD",
-            "raw_status": "Questionable",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "LV_J_BECH",
             "player_key": "J_BECH",
             "full_clean": "JACK BECH"
@@ -10062,8 +10058,8 @@
             "pos": "WR",
             "player": "Jack Bech",
             "backup": "Malik Benson",
-            "status": "QUESTIONABLE_GTD",
-            "raw_status": "Questionable",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "LV_J_BECH",
             "player_key": "J_BECH",
             "full_clean": "JACK BECH"
@@ -10128,8 +10124,8 @@
             "pos": "RG",
             "player": "Trey Zuhn III",
             "backup": "Caleb Rogers",
-            "status": "QUESTIONABLE_GTD",
-            "raw_status": "Questionable",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "LV_T_ZUHN",
             "player_key": "T_ZUHN",
             "full_clean": "TREY ZUHN"
@@ -10229,9 +10225,9 @@
             "slot": "WR3",
             "position": "WR",
             "player_name": "Jack Bech",
-            "status": "QUESTIONABLE_GTD",
-            "raw_espn_status": "Questionable",
-            "detail": "Questionable",
+            "status": "OUT_INACTIVO",
+            "raw_espn_status": "Out",
+            "detail": "Out",
             "recien_activado": false
           },
           {
@@ -10283,9 +10279,9 @@
             "slot": "RG",
             "position": "RG",
             "player_name": "Trey Zuhn III",
-            "status": "QUESTIONABLE_GTD",
-            "raw_espn_status": "Questionable",
-            "detail": "Questionable",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
             "recien_activado": false
           },
           {
@@ -10331,6 +10327,18 @@
       "injuries": [
         {
           "team": "MIA",
+          "player": "Jonah Savaiinaea",
+          "short_name": "Jonah Savaiinaea",
+          "pos": "G",
+          "pos_group": "OL",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873133",
+          "canonical_key": "MIA_J_SAVAIINAEA",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "MIA",
           "player": "Brady Cook",
           "short_name": "Brady Cook",
           "pos": "QB",
@@ -10339,7 +10347,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "MIA_B_COOK",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIA",
@@ -10351,19 +10359,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "MIA_D_TRADER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "MIA",
-          "player": "Ollie Gordon II",
-          "short_name": "Ollie Gordon II",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873133",
-          "canonical_key": "MIA_O_GORDON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIA",
@@ -10375,7 +10371,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "MIA_C_HAYNES",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIA",
@@ -10387,36 +10383,36 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873133",
           "canonical_key": "MIA_M_DIAL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "MIA",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Malik Willis",
         "qb1_base": "M. Willis",
-        "qb1_status": "RECIEN_ACTIVADO",
-        "qb1_tag": "NUEVO",
+        "qb1_status": "ACTIVO_CONFIRMADO",
+        "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
-        "rb1_out": true,
+        "rb1_out": false,
         "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 0,
         "recien_activados": [
-          "Malik Willis (QB1)"
+          "Ollie Gordon II (RB1)"
         ],
-        "bajas_out_doubtful": [
-          "Ollie Gordon II (RB1 - OUT)"
+        "bajas_out_doubtful": [],
+        "questionable_gtd": [
+          "Jonah Savaiinaea (RG - GTD)"
         ],
-        "questionable_gtd": [],
         "bajas_top3_pills": [
           {
-            "priority": 3,
-            "player": "Ollie Gordon II",
-            "slot": "RB1",
-            "badge": "OUT",
-            "raw_status": "Out",
-            "text": "Ollie Gordon II (RB1 - OUT)"
+            "priority": 25,
+            "player": "Jonah Savaiinaea",
+            "slot": "RG",
+            "badge": "GTD",
+            "raw_status": "Questionable",
+            "text": "Jonah Savaiinaea (RG - GTD)"
           }
         ],
         "traspasos_altas": [],
@@ -10428,8 +10424,8 @@
             "pos": "QB",
             "player": "Malik Willis",
             "backup": "Kyle McCord",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "MIA_M_WILLIS",
             "player_key": "M_WILLIS",
             "full_clean": "MALIK WILLIS"
@@ -10439,8 +10435,8 @@
             "pos": "RB",
             "player": "Ollie Gordon II",
             "backup": "Jaylen Wright",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "MIA_O_GORDON",
             "player_key": "O_GORDON",
             "full_clean": "OLLIE GORDON"
@@ -10518,8 +10514,8 @@
             "pos": "QB",
             "player": "Malik Willis",
             "backup": "Kyle McCord",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "MIA_M_WILLIS",
             "player_key": "M_WILLIS",
             "full_clean": "MALIK WILLIS"
@@ -10529,8 +10525,8 @@
             "pos": "RB",
             "player": "Ollie Gordon II",
             "backup": "Jaylen Wright",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "MIA_O_GORDON",
             "player_key": "O_GORDON",
             "full_clean": "OLLIE GORDON"
@@ -10639,8 +10635,8 @@
             "pos": "RG",
             "player": "Jonah Savaiinaea",
             "backup": "Jarrett Kingston",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_status": "Questionable",
             "canonical_key": "MIA_J_SAVAIINAEA",
             "player_key": "J_SAVAIINAEA",
             "full_clean": "JONAH SAVAIINAEA"
@@ -10695,19 +10691,19 @@
             "slot": "QB1",
             "position": "QB",
             "player_name": "Malik Willis",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: INJURED RESERVE)",
-            "detail": "Activated (Prev: INJURED RESERVE)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "RB1",
             "position": "RB",
             "player_name": "Ollie Gordon II",
-            "status": "OUT_INACTIVO",
-            "raw_espn_status": "Out",
-            "detail": "Out",
-            "recien_activado": false
+            "status": "RECIEN_ACTIVADO",
+            "raw_espn_status": "Activated (Prev: OUT)",
+            "detail": "Activated (Prev: OUT)",
+            "recien_activado": true
           },
           {
             "slot": "RB2",
@@ -10794,9 +10790,9 @@
             "slot": "RG",
             "position": "RG",
             "player_name": "Jonah Savaiinaea",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active",
-            "detail": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_espn_status": "Questionable",
+            "detail": "Questionable",
             "recien_activado": false
           },
           {
@@ -10850,7 +10846,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873138",
           "canonical_key": "MIN_T_HOCKENSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIN",
@@ -10862,7 +10858,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "MIN_G_BARTHOLOMEW",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIN",
@@ -10874,7 +10870,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "MIN_A_GINKEL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIN",
@@ -10886,7 +10882,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "MIN_J_OLIVER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "MIN",
@@ -10898,12 +10894,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873138",
           "canonical_key": "MIN_B_RICHTER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "MIN",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Kirk Cousins",
         "qb1_base": "C. Wentz",
         "qb1_status": "TRASPASO_NUEVO",
@@ -10930,7 +10926,7 @@
         ],
         "traspasos_altas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "K. Cousins",
             "Pos": "QB",
             "Equipo_Prev": "LV",
@@ -11370,6 +11366,18 @@
       "injuries": [
         {
           "team": "NE",
+          "player": "TreVeyon Henderson",
+          "short_name": "TreVeyon Henderson",
+          "pos": "RB",
+          "pos_group": "RB",
+          "raw_status": "Injured Reserve",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873139",
+          "canonical_key": "NE_T_HENDERSON",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "NE",
           "player": "Caleb Lomu",
           "short_name": "Caleb Lomu",
           "pos": "OT",
@@ -11378,7 +11386,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873139",
           "canonical_key": "NE_C_LOMU",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NE",
@@ -11390,19 +11398,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873139",
           "canonical_key": "NE_D_DOUGLAS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "NE",
-          "player": "TreVeyon Henderson",
-          "short_name": "TreVeyon Henderson",
-          "pos": "RB",
-          "pos_group": "RB",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873139",
-          "canonical_key": "NE_T_HENDERSON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NE",
@@ -11414,7 +11410,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873139",
           "canonical_key": "NE_T_DEVITO",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NE",
@@ -11426,12 +11422,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873139",
           "canonical_key": "NE_A_BROWN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "NE",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Tommy DeVito",
         "qb1_base": "D. Maye",
         "qb1_status": "QUESTIONABLE_GTD",
@@ -11888,6 +11884,18 @@
       "injuries": [
         {
           "team": "NO",
+          "player": "Kaden Elliss",
+          "short_name": "Kaden Elliss",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873134",
+          "canonical_key": "NO_K_ELLISS",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "NO",
           "player": "Bryce Lance",
           "short_name": "Bryce Lance",
           "pos": "WR",
@@ -11896,7 +11904,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "NO_B_LANCE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NO",
@@ -11908,7 +11916,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "NO_P_WERNER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NO",
@@ -11920,7 +11928,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "NO_A_RICHARDS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NO",
@@ -11932,34 +11940,24 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "NO_N_SHEPHERD",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "NO",
-          "player": "Tyler Shough",
-          "short_name": "Tyler Shough",
-          "pos": "QB",
-          "pos_group": "QB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873134",
-          "canonical_key": "NO_T_SHOUGH",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "NO",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
-        "qb1_name": "Spencer Rattler",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
+        "qb1_name": "Tyler Shough",
         "qb1_base": "T. Shough",
-        "qb1_status": "ACTIVO_CONFIRMADO",
+        "qb1_status": "RECIEN_ACTIVADO",
         "qb1_tag": "NUEVO",
-        "qb1_out_or_replaced": true,
+        "qb1_out_or_replaced": false,
         "rb1_out": false,
         "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 0,
-        "recien_activados": [],
+        "recien_activados": [
+          "Tyler Shough (QB1)"
+        ],
         "bajas_out_doubtful": [],
         "questionable_gtd": [],
         "bajas_top3_pills": [],
@@ -11970,13 +11968,13 @@
           "QB1": {
             "slot": "QB1",
             "pos": "QB",
-            "player": "Spencer Rattler",
+            "player": "Tyler Shough",
             "backup": "Spencer Rattler",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active (Backup promoted to QB1)",
-            "canonical_key": "NO_S_RATTLER",
-            "player_key": "S_RATTLER",
-            "full_clean": "SPENCER RATTLER"
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
+            "canonical_key": "NO_T_SHOUGH",
+            "player_key": "T_SHOUGH",
+            "full_clean": "TYLER SHOUGH"
           },
           "RB1": {
             "slot": "RB1",
@@ -12060,13 +12058,13 @@
           "QB1": {
             "slot": "QB1",
             "pos": "QB",
-            "player": "Spencer Rattler",
+            "player": "Tyler Shough",
             "backup": "Spencer Rattler",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active (Backup promoted to QB1)",
-            "canonical_key": "NO_S_RATTLER",
-            "player_key": "S_RATTLER",
-            "full_clean": "SPENCER RATTLER"
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
+            "canonical_key": "NO_T_SHOUGH",
+            "player_key": "T_SHOUGH",
+            "full_clean": "TYLER SHOUGH"
           },
           "RB1": {
             "slot": "RB1",
@@ -12238,11 +12236,11 @@
           {
             "slot": "QB1",
             "position": "QB",
-            "player_name": "Spencer Rattler",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active (Backup promoted to QB1)",
-            "detail": "Active (Backup promoted to QB1)",
-            "recien_activado": false
+            "player_name": "Tyler Shough",
+            "status": "RECIEN_ACTIVADO",
+            "raw_espn_status": "Activated (Prev: OUT)",
+            "detail": "Activated (Prev: OUT)",
+            "recien_activado": true
           },
           {
             "slot": "RB1",
@@ -12386,6 +12384,18 @@
       "injuries": [
         {
           "team": "NYG",
+          "player": "Deonte Banks",
+          "short_name": "Deonte Banks",
+          "pos": "CB",
+          "pos_group": "CB",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873130",
+          "canonical_key": "NYG_D_BANKS",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "NYG",
           "player": "Von Miller",
           "short_name": "Von Miller",
           "pos": "LB",
@@ -12394,7 +12404,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "NYG_V_MILLER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NYG",
@@ -12406,7 +12416,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "NYG_D_ZVADA",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NYG",
@@ -12418,7 +12428,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "NYG_T_THOMAS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NYG",
@@ -12430,50 +12440,31 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873130",
           "canonical_key": "NYG_F_MAUIGOA",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "NYG",
-          "player": "Darnell Mooney",
-          "short_name": "Darnell Mooney",
-          "pos": "WR",
-          "pos_group": "WR",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873130",
-          "canonical_key": "NYG_D_MOONEY",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "NYG",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "J.J. McCarthy",
         "qb1_base": "J.J. McCarthy",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [
-          "Darnell Mooney"
-        ],
+        "wr1_te1_out_players": [],
         "ol_out_count": 1,
         "def_key_out_count": 0,
-        "recien_activados": [],
+        "recien_activados": [
+          "Darnell Mooney (WR3)"
+        ],
         "bajas_out_doubtful": [
-          "Darnell Mooney (WR3 - OUT)",
           "Francis Mauigoa (RG - OUT)"
         ],
-        "questionable_gtd": [],
+        "questionable_gtd": [
+          "Deonte Banks (CB1 - GTD)"
+        ],
         "bajas_top3_pills": [
-          {
-            "priority": 7,
-            "player": "Darnell Mooney",
-            "slot": "WR3",
-            "badge": "OUT",
-            "raw_status": "Out",
-            "text": "Darnell Mooney (WR3 - OUT)"
-          },
           {
             "priority": 15,
             "player": "Francis Mauigoa",
@@ -12481,6 +12472,14 @@
             "badge": "OUT",
             "raw_status": "Out",
             "text": "Francis Mauigoa (RG - OUT)"
+          },
+          {
+            "priority": 21,
+            "player": "Deonte Banks",
+            "slot": "CB1",
+            "badge": "GTD",
+            "raw_status": "Questionable",
+            "text": "Deonte Banks (CB1 - GTD)"
           }
         ],
         "traspasos_altas": [],
@@ -12547,8 +12546,8 @@
             "pos": "WR",
             "player": "Darnell Mooney",
             "backup": "Calvin Austin III",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "NYG_D_MOONEY",
             "player_key": "D_MOONEY",
             "full_clean": "DARNELL MOONEY"
@@ -12637,8 +12636,8 @@
             "pos": "WR",
             "player": "Darnell Mooney",
             "backup": "Calvin Austin III",
-            "status": "OUT_INACTIVO",
-            "raw_status": "Out",
+            "status": "RECIEN_ACTIVADO",
+            "raw_status": "Activated (Prev: OUT)",
             "canonical_key": "NYG_D_MOONEY",
             "player_key": "D_MOONEY",
             "full_clean": "DARNELL MOONEY"
@@ -12725,8 +12724,8 @@
             "pos": "CB",
             "player": "Deonte Banks",
             "backup": "Korie Black",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_status": "Questionable",
             "canonical_key": "NYG_D_BANKS",
             "player_key": "D_BANKS",
             "full_clean": "DEONTE BANKS"
@@ -12804,10 +12803,10 @@
             "slot": "WR3",
             "position": "WR",
             "player_name": "Darnell Mooney",
-            "status": "OUT_INACTIVO",
-            "raw_espn_status": "Out",
-            "detail": "Out",
-            "recien_activado": false
+            "status": "RECIEN_ACTIVADO",
+            "raw_espn_status": "Activated (Prev: OUT)",
+            "detail": "Activated (Prev: OUT)",
+            "recien_activado": true
           },
           {
             "slot": "TE1",
@@ -12876,9 +12875,9 @@
             "slot": "CB1",
             "position": "CB",
             "player_name": "Deonte Banks",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active",
-            "detail": "Active",
+            "status": "QUESTIONABLE_GTD",
+            "raw_espn_status": "Questionable",
+            "detail": "Questionable",
             "recien_activado": false
           },
           {
@@ -12906,68 +12905,68 @@
       "injuries": [
         {
           "team": "NYJ",
-          "player": "Max Mitchell",
-          "short_name": "Max Mitchell",
-          "pos": "OT",
-          "pos_group": "OL",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "player": "Jelani Woods",
+          "short_name": "Jelani Woods",
+          "pos": "TE",
+          "pos_group": "TE",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873135",
-          "canonical_key": "NYJ_M_MITCHELL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "NYJ_J_WOODS",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NYJ",
-          "player": "Marcelino McCrary-Ball",
-          "short_name": "Marcelino McCrary-Ball",
+          "player": "Trevin Wallace",
+          "short_name": "Trevin Wallace",
           "pos": "LB",
           "pos_group": "LB",
-          "raw_status": "Questionable",
-          "status_code": "QUESTIONABLE_GTD",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873135",
-          "canonical_key": "NYJ_M_BALL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "NYJ_T_WALLACE",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "NYJ",
-          "player": "Tyler Baron",
-          "short_name": "Tyler Baron",
-          "pos": "DE",
+          "player": "Tim Patrick",
+          "short_name": "Tim Patrick",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873135",
+          "canonical_key": "NYJ_T_PATRICK",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "NYJ",
+          "player": "Jaden Keller",
+          "short_name": "Jaden Keller",
+          "pos": "LB",
+          "pos_group": "LB",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873135",
+          "canonical_key": "NYJ_J_KELLER",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "NYJ",
+          "player": "Jack Heflin",
+          "short_name": "Jack Heflin",
+          "pos": "DT",
           "pos_group": "EDGE",
           "raw_status": "Out",
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873135",
-          "canonical_key": "NYJ_T_BARON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "NYJ",
-          "player": "Blake Freeland",
-          "short_name": "Blake Freeland",
-          "pos": "OT",
-          "pos_group": "OL",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873135",
-          "canonical_key": "NYJ_B_FREELAND",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "NYJ",
-          "player": "Anez Cooper",
-          "short_name": "Anez Cooper",
-          "pos": "G",
-          "pos_group": "OL",
-          "raw_status": "Injured Reserve",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873135",
-          "canonical_key": "NYJ_A_COOPER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "canonical_key": "NYJ_J_HEFLIN",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "NYJ",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Geno Smith",
         "qb1_base": "G. Smith",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -13414,7 +13413,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873125",
           "canonical_key": "PHI_J_MILTON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PHI",
@@ -13426,7 +13425,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873125",
           "canonical_key": "PHI_S_BARKLEY",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PHI",
@@ -13438,7 +13437,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873125",
           "canonical_key": "PHI_W_SHIPLEY",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PHI",
@@ -13450,7 +13449,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873125",
           "canonical_key": "PHI_N_SMITH",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PHI",
@@ -13462,12 +13461,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873125",
           "canonical_key": "PHI_C_PAYTON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "PHI",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Joe Milton III",
         "qb1_base": "J. Milton III",
         "qb1_status": "QUESTIONABLE_GTD",
@@ -13477,10 +13476,7 @@
         "wr1_te1_out_players": [],
         "ol_out_count": 0,
         "def_key_out_count": 0,
-        "recien_activados": [
-          "Darius Cooper (WR3)",
-          "Dallas Goedert (TE1)"
-        ],
+        "recien_activados": [],
         "bajas_out_doubtful": [],
         "questionable_gtd": [
           "Joe Milton III (QB1 - GTD)",
@@ -13577,8 +13573,8 @@
             "pos": "WR",
             "player": "Darius Cooper",
             "backup": "Erik Ezukanma",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "PHI_D_COOPER",
             "player_key": "D_COOPER",
             "full_clean": "DARIUS COOPER"
@@ -13588,8 +13584,8 @@
             "pos": "TE",
             "player": "Dallas Goedert",
             "backup": "Eli Stowers",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "PHI_D_GOEDERT",
             "player_key": "D_GOEDERT",
             "full_clean": "DALLAS GOEDERT"
@@ -13667,8 +13663,8 @@
             "pos": "WR",
             "player": "Darius Cooper",
             "backup": "Erik Ezukanma",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "PHI_D_COOPER",
             "player_key": "D_COOPER",
             "full_clean": "DARIUS COOPER"
@@ -13678,8 +13674,8 @@
             "pos": "TE",
             "player": "Dallas Goedert",
             "backup": "Eli Stowers",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: OUT)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "PHI_D_GOEDERT",
             "player_key": "D_GOEDERT",
             "full_clean": "DALLAS GOEDERT"
@@ -13834,19 +13830,19 @@
             "slot": "WR3",
             "position": "WR",
             "player_name": "Darius Cooper",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: OUT)",
-            "detail": "Activated (Prev: OUT)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "TE1",
             "position": "TE",
             "player_name": "Dallas Goedert",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: OUT)",
-            "detail": "Activated (Prev: OUT)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "TE2",
@@ -13944,7 +13940,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "PIT_E_HEIDENREICH",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PIT",
@@ -13956,7 +13952,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "PIT_K_WETJEN",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PIT",
@@ -13968,7 +13964,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "PIT_D_ALLAR",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PIT",
@@ -13980,7 +13976,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "PIT_E_OTOMEWO",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "PIT",
@@ -13992,12 +13988,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873128",
           "canonical_key": "PIT_J_SAWYER",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "PIT",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Mason Rudolph",
         "qb1_base": "A. Rodgers",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -14014,7 +14010,7 @@
         "traspasos_altas": [],
         "traspasos_bajas": [
           {
-            "Timestamp_CST": "2026-12-20 11:52:46 CST",
+            "Timestamp_CST": "2026-12-20 14:19:04 CST",
             "Player": "A. Rodgers",
             "Pos": "QB",
             "Equipo_Prev": "PIT",
@@ -14461,7 +14457,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873125",
           "canonical_key": "SEA_T_KNIGHT",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SEA",
@@ -14473,7 +14469,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873125",
           "canonical_key": "SEA_J_JOBE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SEA",
@@ -14485,7 +14481,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873125",
           "canonical_key": "SEA_N_MULLENS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SEA",
@@ -14497,7 +14493,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873125",
           "canonical_key": "SEA_N_PRITCHETT",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SEA",
@@ -14509,12 +14505,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873125",
           "canonical_key": "SEA_D_LAWRENCE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "SEA",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Sam Darnold",
         "qb1_base": "D. Lock",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -14970,7 +14966,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873124",
           "canonical_key": "SF_D_LENOIR",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SF",
@@ -14982,7 +14978,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873124",
           "canonical_key": "SF_D_SAMUEL",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SF",
@@ -14994,7 +14990,7 @@
           "status_code": "QUESTIONABLE_GTD",
           "comment": "event_summary:401873124",
           "canonical_key": "SF_M_EVANS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SF",
@@ -15006,7 +15002,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873124",
           "canonical_key": "SF_D_STRIBLING",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "SF",
@@ -15018,12 +15014,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873124",
           "canonical_key": "SF_J_COWING",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "SF",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Brock Purdy",
         "qb1_base": "B. Purdy",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -15488,7 +15484,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "TB_E_STICK",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "TB",
@@ -15500,7 +15496,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "TB_A_WINFIELD",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "TB",
@@ -15512,7 +15508,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "TB_E_ROBERTS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "TB",
@@ -15524,7 +15520,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "TB_J_SKULE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "TB",
@@ -15536,12 +15532,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873134",
           "canonical_key": "TB_B_IRVING",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "TB",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Baker Mayfield",
         "qb1_base": "B. Mayfield",
         "qb1_status": "ACTIVO_CONFIRMADO",
@@ -15989,6 +15985,30 @@
       "injuries": [
         {
           "team": "TEN",
+          "player": "John Franklin-Myers",
+          "short_name": "John Franklin-Myers",
+          "pos": "DE",
+          "pos_group": "EDGE",
+          "raw_status": "Questionable",
+          "status_code": "QUESTIONABLE_GTD",
+          "comment": "event_summary:401873131",
+          "canonical_key": "TEN_J_MYERS",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "TEN",
+          "player": "Carnell Tate",
+          "short_name": "Carnell Tate",
+          "pos": "WR",
+          "pos_group": "WR",
+          "raw_status": "Out",
+          "status_code": "OUT_INACTIVO",
+          "comment": "event_summary:401873131",
+          "canonical_key": "TEN_C_TATE",
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
+        },
+        {
+          "team": "TEN",
           "player": "Chandler Zavala",
           "short_name": "Chandler Zavala",
           "pos": "G",
@@ -15997,7 +16017,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873131",
           "canonical_key": "TEN_C_ZAVALA",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "TEN",
@@ -16009,7 +16029,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873131",
           "canonical_key": "TEN_C_THORNTON",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "TEN",
@@ -16021,49 +16041,38 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873131",
           "canonical_key": "TEN_T_JONES",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "TEN",
-          "player": "DeMonte Capehart",
-          "short_name": "DeMonte Capehart",
-          "pos": "DT",
-          "pos_group": "EDGE",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873131",
-          "canonical_key": "TEN_D_CAPEHART",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
-        },
-        {
-          "team": "TEN",
-          "player": "Tatum Bethune",
-          "short_name": "Tatum Bethune",
-          "pos": "LB",
-          "pos_group": "LB",
-          "raw_status": "Out",
-          "status_code": "OUT_INACTIVO",
-          "comment": "event_summary:401873131",
-          "canonical_key": "TEN_T_BETHUNE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "TEN",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Cam Ward",
         "qb1_base": "C. Ward",
         "qb1_status": "ACTIVO_CONFIRMADO",
         "qb1_tag": "TITULAR OK",
         "qb1_out_or_replaced": false,
         "rb1_out": false,
-        "wr1_te1_out_players": [],
+        "wr1_te1_out_players": [
+          "Carnell Tate"
+        ],
         "ol_out_count": 0,
         "def_key_out_count": 0,
         "recien_activados": [],
-        "bajas_out_doubtful": [],
+        "bajas_out_doubtful": [
+          "Carnell Tate (WR1 - OUT)"
+        ],
         "questionable_gtd": [],
-        "bajas_top3_pills": [],
+        "bajas_top3_pills": [
+          {
+            "priority": 2,
+            "player": "Carnell Tate",
+            "slot": "WR1",
+            "badge": "OUT",
+            "raw_status": "Out",
+            "text": "Carnell Tate (WR1 - OUT)"
+          }
+        ],
         "traspasos_altas": [],
         "traspasos_bajas": [],
         "traspasos_resumen": [],
@@ -16106,8 +16115,8 @@
             "pos": "WR",
             "player": "Carnell Tate",
             "backup": "Calvin Ridley",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "TEN_C_TATE",
             "player_key": "C_TATE",
             "full_clean": "CARNELL TATE"
@@ -16196,8 +16205,8 @@
             "pos": "WR",
             "player": "Carnell Tate",
             "backup": "Calvin Ridley",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_status": "Active",
+            "status": "OUT_INACTIVO",
+            "raw_status": "Out",
             "canonical_key": "TEN_C_TATE",
             "player_key": "C_TATE",
             "full_clean": "CARNELL TATE"
@@ -16262,8 +16271,8 @@
             "pos": "LG",
             "player": "Peter Skoronski",
             "backup": "Atonio Mafi",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "TEN_P_SKORONSKI",
             "player_key": "P_SKORONSKI",
             "full_clean": "PETER SKORONSKI"
@@ -16306,8 +16315,8 @@
             "pos": "CB",
             "player": "Joshua Williams",
             "backup": "Corey Thornton",
-            "status": "RECIEN_ACTIVADO",
-            "raw_status": "Activated (Prev: INJURED RESERVE)",
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_status": "Active",
             "canonical_key": "TEN_J_WILLIAMS",
             "player_key": "J_WILLIAMS",
             "full_clean": "JOSHUA WILLIAMS"
@@ -16367,9 +16376,9 @@
             "slot": "WR1",
             "position": "WR",
             "player_name": "Carnell Tate",
-            "status": "ACTIVO_CONFIRMADO",
-            "raw_espn_status": "Active",
-            "detail": "Active",
+            "status": "OUT_INACTIVO",
+            "raw_espn_status": "Out",
+            "detail": "Out",
             "recien_activado": false
           },
           {
@@ -16421,10 +16430,10 @@
             "slot": "LG",
             "position": "LG",
             "player_name": "Peter Skoronski",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: INJURED RESERVE)",
-            "detail": "Activated (Prev: INJURED RESERVE)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "C",
@@ -16457,10 +16466,10 @@
             "slot": "CB1",
             "position": "CB",
             "player_name": "Joshua Williams",
-            "status": "RECIEN_ACTIVADO",
-            "raw_espn_status": "Activated (Prev: INJURED RESERVE)",
-            "detail": "Activated (Prev: INJURED RESERVE)",
-            "recien_activado": true
+            "status": "ACTIVO_CONFIRMADO",
+            "raw_espn_status": "Active",
+            "detail": "Active",
+            "recien_activado": false
           },
           {
             "slot": "EDGE1",
@@ -16495,7 +16504,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "WAS_A_KALIAKMANIS",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "WAS",
@@ -16507,7 +16516,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "WAS_T_TOGIAI",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "WAS",
@@ -16519,7 +16528,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "WAS_C_OMENIHU",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "WAS",
@@ -16531,7 +16540,7 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "WAS_E_POLE",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         },
         {
           "team": "WAS",
@@ -16543,12 +16552,12 @@
           "status_code": "OUT_INACTIVO",
           "comment": "event_summary:401873127",
           "canonical_key": "WAS_F_MOREAU",
-          "timestamp_cst": "2026-12-20 11:52:45 CST"
+          "timestamp_cst": "2026-12-20 14:19:04 CST"
         }
       ],
       "summary": {
         "team": "WAS",
-        "timestamp_cst": "2026-12-20 11:52:45 CST",
+        "timestamp_cst": "2026-12-20 14:19:04 CST",
         "qb1_name": "Jayden Daniels",
         "qb1_base": "J. Daniels",
         "qb1_status": "ACTIVO_CONFIRMADO",
