@@ -1,66 +1,66 @@
 {
-  "timestamp_cst": "2026-12-24 19:02:02 CST",
-  "semana": 16,
+  "timestamp_cst": "2026-12-24 20:43:15 CST",
+  "semana": 10,
   "weather_by_matchup": {
     "HOU @ PHI": {
       "home_abbr": "PHI",
       "stadium": "Lincoln Financial Field",
       "roof": "OUTDOOR",
-      "temp_c": 2.7,
-      "temp_f": 36.9,
-      "wind_kmh": 25.1,
-      "wind_mph": 15.6,
+      "temp_c": 2.1,
+      "temp_f": 35.8,
+      "wind_kmh": 24.9,
+      "wind_mph": 15.5,
       "precip_prob": 0.0,
       "clima_adverso": true,
-      "ajuste_total_pts": -2.6,
+      "ajuste_total_pts": -2.58,
       "pass_rate_multiplier": 0.94,
       "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 37°F (3°C) · Viento 16 mph (25 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
+      "resumen_clima": "Abierto · 36°F (2°C) · Viento 16 mph (25 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
     },
     "GB @ CHI": {
       "home_abbr": "CHI",
       "stadium": "Soldier Field",
       "roof": "OUTDOOR",
-      "temp_c": -2.9,
-      "temp_f": 26.8,
-      "wind_kmh": 23.5,
-      "wind_mph": 14.6,
+      "temp_c": -2.4,
+      "temp_f": 27.7,
+      "wind_kmh": 24.8,
+      "wind_mph": 15.4,
       "precip_prob": 0.0,
-      "clima_adverso": false,
-      "ajuste_total_pts": 0.0,
-      "pass_rate_multiplier": 1.0,
-      "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 27°F (-3°C) · Viento 15 mph (24 km/h) · Lluvia 0%"
+      "clima_adverso": true,
+      "ajuste_total_pts": -2.57,
+      "pass_rate_multiplier": 0.94,
+      "pass_yds_multiplier": 0.92,
+      "resumen_clima": "Abierto · 28°F (-2°C) · Viento 15 mph (25 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
     },
     "BUF @ DEN": {
       "home_abbr": "DEN",
       "stadium": "Empower Field at Mile High",
       "roof": "OUTDOOR",
-      "temp_c": 9.1,
-      "temp_f": 48.4,
-      "wind_kmh": 5.4,
-      "wind_mph": 3.4,
+      "temp_c": 10.3,
+      "temp_f": 50.5,
+      "wind_kmh": 4.1,
+      "wind_mph": 2.5,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 48°F (9°C) · Viento 3 mph (5 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 50°F (10°C) · Viento 2 mph (4 km/h) · Lluvia 0%"
     },
     "LA @ SEA": {
       "home_abbr": "SEA",
       "stadium": "Lumen Field",
       "roof": "OUTDOOR",
-      "temp_c": 5.5,
-      "temp_f": 41.9,
-      "wind_kmh": 18.4,
-      "wind_mph": 11.4,
-      "precip_prob": 11.0,
+      "temp_c": 6.1,
+      "temp_f": 43.0,
+      "wind_kmh": 14.7,
+      "wind_mph": 9.1,
+      "precip_prob": 14.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 42°F (6°C) · Viento 11 mph (18 km/h) · Lluvia 11%"
+      "resumen_clima": "Abierto · 43°F (6°C) · Viento 9 mph (15 km/h) · Lluvia 14%"
     },
     "CIN @ IND": {
       "home_abbr": "IND",
@@ -111,16 +111,16 @@
       "home_abbr": "MIA",
       "stadium": "Hard Rock Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 14.5,
-      "temp_f": 58.1,
-      "wind_kmh": 22.0,
-      "wind_mph": 13.7,
+      "temp_c": 13.3,
+      "temp_f": 55.9,
+      "wind_kmh": 21.4,
+      "wind_mph": 13.3,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 58°F (14°C) · Viento 14 mph (22 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 56°F (13°C) · Viento 13 mph (21 km/h) · Lluvia 0%"
     },
     "ARI @ NO": {
       "home_abbr": "NO",
@@ -141,46 +141,46 @@
       "home_abbr": "NYJ",
       "stadium": "MetLife Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 3.4,
-      "temp_f": 38.1,
-      "wind_kmh": 24.4,
-      "wind_mph": 15.2,
-      "precip_prob": 0.0,
-      "clima_adverso": true,
-      "ajuste_total_pts": -2.54,
-      "pass_rate_multiplier": 0.94,
-      "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 38°F (3°C) · Viento 15 mph (24 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
-    },
-    "CAR @ PIT": {
-      "home_abbr": "PIT",
-      "stadium": "Acrisure Stadium",
-      "roof": "OUTDOOR",
-      "temp_c": -0.6,
-      "temp_f": 30.9,
-      "wind_kmh": 25.3,
-      "wind_mph": 15.7,
-      "precip_prob": 3.0,
-      "clima_adverso": true,
-      "ajuste_total_pts": -2.62,
-      "pass_rate_multiplier": 0.94,
-      "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 31°F (-1°C) · Viento 16 mph (25 km/h) · Lluvia 3% ⚠️ Viento/Lluvia"
-    },
-    "CLE @ BAL": {
-      "home_abbr": "BAL",
-      "stadium": "M&T Bank Stadium",
-      "roof": "OUTDOOR",
-      "temp_c": 3.1,
-      "temp_f": 37.6,
-      "wind_kmh": 20.5,
-      "wind_mph": 12.7,
+      "temp_c": 2.6,
+      "temp_f": 36.7,
+      "wind_kmh": 22.5,
+      "wind_mph": 14.0,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 38°F (3°C) · Viento 13 mph (20 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 37°F (3°C) · Viento 14 mph (22 km/h) · Lluvia 0%"
+    },
+    "CAR @ PIT": {
+      "home_abbr": "PIT",
+      "stadium": "Acrisure Stadium",
+      "roof": "OUTDOOR",
+      "temp_c": -0.2,
+      "temp_f": 31.6,
+      "wind_kmh": 28.3,
+      "wind_mph": 17.6,
+      "precip_prob": 3.0,
+      "clima_adverso": true,
+      "ajuste_total_pts": -2.89,
+      "pass_rate_multiplier": 0.94,
+      "pass_yds_multiplier": 0.92,
+      "resumen_clima": "Abierto · 32°F (-0°C) · Viento 18 mph (28 km/h) · Lluvia 3% ⚠️ Viento/Lluvia"
+    },
+    "CLE @ BAL": {
+      "home_abbr": "BAL",
+      "stadium": "M&T Bank Stadium",
+      "roof": "OUTDOOR",
+      "temp_c": 2.4,
+      "temp_f": 36.3,
+      "wind_kmh": 22.5,
+      "wind_mph": 14.0,
+      "precip_prob": 0.0,
+      "clima_adverso": false,
+      "ajuste_total_pts": 0.0,
+      "pass_rate_multiplier": 1.0,
+      "pass_yds_multiplier": 1.0,
+      "resumen_clima": "Abierto · 36°F (2°C) · Viento 14 mph (22 km/h) · Lluvia 0%"
     },
     "TEN @ LV": {
       "home_abbr": "LV",
@@ -203,14 +203,14 @@
       "roof": "OUTDOOR",
       "temp_c": 5.3,
       "temp_f": 41.5,
-      "wind_kmh": 18.2,
-      "wind_mph": 11.3,
+      "wind_kmh": 17.1,
+      "wind_mph": 10.6,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 42°F (5°C) · Viento 11 mph (18 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 42°F (5°C) · Viento 11 mph (17 km/h) · Lluvia 0%"
     },
     "JAX @ DAL": {
       "home_abbr": "DAL",
@@ -248,61 +248,61 @@
       "home_abbr": "PHI",
       "stadium": "Lincoln Financial Field",
       "roof": "OUTDOOR",
-      "temp_c": 2.7,
-      "temp_f": 36.9,
-      "wind_kmh": 25.1,
-      "wind_mph": 15.6,
+      "temp_c": 2.1,
+      "temp_f": 35.8,
+      "wind_kmh": 24.9,
+      "wind_mph": 15.5,
       "precip_prob": 0.0,
       "clima_adverso": true,
-      "ajuste_total_pts": -2.6,
+      "ajuste_total_pts": -2.58,
       "pass_rate_multiplier": 0.94,
       "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 37°F (3°C) · Viento 16 mph (25 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
+      "resumen_clima": "Abierto · 36°F (2°C) · Viento 16 mph (25 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
     },
     "CHI": {
       "home_abbr": "CHI",
       "stadium": "Soldier Field",
       "roof": "OUTDOOR",
-      "temp_c": -2.9,
-      "temp_f": 26.8,
-      "wind_kmh": 23.5,
-      "wind_mph": 14.6,
+      "temp_c": -2.4,
+      "temp_f": 27.7,
+      "wind_kmh": 24.8,
+      "wind_mph": 15.4,
       "precip_prob": 0.0,
-      "clima_adverso": false,
-      "ajuste_total_pts": 0.0,
-      "pass_rate_multiplier": 1.0,
-      "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 27°F (-3°C) · Viento 15 mph (24 km/h) · Lluvia 0%"
+      "clima_adverso": true,
+      "ajuste_total_pts": -2.57,
+      "pass_rate_multiplier": 0.94,
+      "pass_yds_multiplier": 0.92,
+      "resumen_clima": "Abierto · 28°F (-2°C) · Viento 15 mph (25 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
     },
     "DEN": {
       "home_abbr": "DEN",
       "stadium": "Empower Field at Mile High",
       "roof": "OUTDOOR",
-      "temp_c": 9.1,
-      "temp_f": 48.4,
-      "wind_kmh": 5.4,
-      "wind_mph": 3.4,
+      "temp_c": 10.3,
+      "temp_f": 50.5,
+      "wind_kmh": 4.1,
+      "wind_mph": 2.5,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 48°F (9°C) · Viento 3 mph (5 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 50°F (10°C) · Viento 2 mph (4 km/h) · Lluvia 0%"
     },
     "SEA": {
       "home_abbr": "SEA",
       "stadium": "Lumen Field",
       "roof": "OUTDOOR",
-      "temp_c": 5.5,
-      "temp_f": 41.9,
-      "wind_kmh": 18.4,
-      "wind_mph": 11.4,
-      "precip_prob": 11.0,
+      "temp_c": 6.1,
+      "temp_f": 43.0,
+      "wind_kmh": 14.7,
+      "wind_mph": 9.1,
+      "precip_prob": 14.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 42°F (6°C) · Viento 11 mph (18 km/h) · Lluvia 11%"
+      "resumen_clima": "Abierto · 43°F (6°C) · Viento 9 mph (15 km/h) · Lluvia 14%"
     },
     "IND": {
       "home_abbr": "IND",
@@ -353,16 +353,16 @@
       "home_abbr": "MIA",
       "stadium": "Hard Rock Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 14.5,
-      "temp_f": 58.1,
-      "wind_kmh": 22.0,
-      "wind_mph": 13.7,
+      "temp_c": 13.3,
+      "temp_f": 55.9,
+      "wind_kmh": 21.4,
+      "wind_mph": 13.3,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 58°F (14°C) · Viento 14 mph (22 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 56°F (13°C) · Viento 13 mph (21 km/h) · Lluvia 0%"
     },
     "NO": {
       "home_abbr": "NO",
@@ -383,46 +383,46 @@
       "home_abbr": "NYJ",
       "stadium": "MetLife Stadium",
       "roof": "OUTDOOR",
-      "temp_c": 3.4,
-      "temp_f": 38.1,
-      "wind_kmh": 24.4,
-      "wind_mph": 15.2,
-      "precip_prob": 0.0,
-      "clima_adverso": true,
-      "ajuste_total_pts": -2.54,
-      "pass_rate_multiplier": 0.94,
-      "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 38°F (3°C) · Viento 15 mph (24 km/h) · Lluvia 0% ⚠️ Viento/Lluvia"
-    },
-    "PIT": {
-      "home_abbr": "PIT",
-      "stadium": "Acrisure Stadium",
-      "roof": "OUTDOOR",
-      "temp_c": -0.6,
-      "temp_f": 30.9,
-      "wind_kmh": 25.3,
-      "wind_mph": 15.7,
-      "precip_prob": 3.0,
-      "clima_adverso": true,
-      "ajuste_total_pts": -2.62,
-      "pass_rate_multiplier": 0.94,
-      "pass_yds_multiplier": 0.92,
-      "resumen_clima": "Abierto · 31°F (-1°C) · Viento 16 mph (25 km/h) · Lluvia 3% ⚠️ Viento/Lluvia"
-    },
-    "BAL": {
-      "home_abbr": "BAL",
-      "stadium": "M&T Bank Stadium",
-      "roof": "OUTDOOR",
-      "temp_c": 3.1,
-      "temp_f": 37.6,
-      "wind_kmh": 20.5,
-      "wind_mph": 12.7,
+      "temp_c": 2.6,
+      "temp_f": 36.7,
+      "wind_kmh": 22.5,
+      "wind_mph": 14.0,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 38°F (3°C) · Viento 13 mph (20 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 37°F (3°C) · Viento 14 mph (22 km/h) · Lluvia 0%"
+    },
+    "PIT": {
+      "home_abbr": "PIT",
+      "stadium": "Acrisure Stadium",
+      "roof": "OUTDOOR",
+      "temp_c": -0.2,
+      "temp_f": 31.6,
+      "wind_kmh": 28.3,
+      "wind_mph": 17.6,
+      "precip_prob": 3.0,
+      "clima_adverso": true,
+      "ajuste_total_pts": -2.89,
+      "pass_rate_multiplier": 0.94,
+      "pass_yds_multiplier": 0.92,
+      "resumen_clima": "Abierto · 32°F (-0°C) · Viento 18 mph (28 km/h) · Lluvia 3% ⚠️ Viento/Lluvia"
+    },
+    "BAL": {
+      "home_abbr": "BAL",
+      "stadium": "M&T Bank Stadium",
+      "roof": "OUTDOOR",
+      "temp_c": 2.4,
+      "temp_f": 36.3,
+      "wind_kmh": 22.5,
+      "wind_mph": 14.0,
+      "precip_prob": 0.0,
+      "clima_adverso": false,
+      "ajuste_total_pts": 0.0,
+      "pass_rate_multiplier": 1.0,
+      "pass_yds_multiplier": 1.0,
+      "resumen_clima": "Abierto · 36°F (2°C) · Viento 14 mph (22 km/h) · Lluvia 0%"
     },
     "LV": {
       "home_abbr": "LV",
@@ -445,14 +445,14 @@
       "roof": "OUTDOOR",
       "temp_c": 5.3,
       "temp_f": 41.5,
-      "wind_kmh": 18.2,
-      "wind_mph": 11.3,
+      "wind_kmh": 17.1,
+      "wind_mph": 10.6,
       "precip_prob": 0.0,
       "clima_adverso": false,
       "ajuste_total_pts": 0.0,
       "pass_rate_multiplier": 1.0,
       "pass_yds_multiplier": 1.0,
-      "resumen_clima": "Abierto · 42°F (5°C) · Viento 11 mph (18 km/h) · Lluvia 0%"
+      "resumen_clima": "Abierto · 42°F (5°C) · Viento 11 mph (17 km/h) · Lluvia 0%"
     },
     "DAL": {
       "home_abbr": "DAL",
@@ -486,12 +486,12 @@
     }
   },
   "roster_moves": {
-    "timestamp_cst": "2026-12-24 19:02:02 CST",
+    "timestamp_cst": "2026-12-24 20:43:15 CST",
     "new_team_adaptation_factor": 0.85,
     "total_moves": 5,
     "moves": [
       {
-        "Timestamp_CST": "2026-12-24 19:02:02 CST",
+        "Timestamp_CST": "2026-12-24 20:43:15 CST",
         "Player": "A. Rodgers",
         "Pos": "QB",
         "Equipo_Prev": "PIT",
@@ -507,7 +507,7 @@
         "player_key": "A_RODGERS"
       },
       {
-        "Timestamp_CST": "2026-12-24 19:02:02 CST",
+        "Timestamp_CST": "2026-12-24 20:43:15 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -523,7 +523,7 @@
         "player_key": "D_JONES"
       },
       {
-        "Timestamp_CST": "2026-12-24 19:02:02 CST",
+        "Timestamp_CST": "2026-12-24 20:43:15 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -539,7 +539,7 @@
         "player_key": "J_DOWNS"
       },
       {
-        "Timestamp_CST": "2026-12-24 19:02:02 CST",
+        "Timestamp_CST": "2026-12-24 20:43:15 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -555,7 +555,7 @@
         "player_key": "K_COUSINS"
       },
       {
-        "Timestamp_CST": "2026-12-24 19:02:02 CST",
+        "Timestamp_CST": "2026-12-24 20:43:15 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -574,7 +574,7 @@
     "by_prev_team": {
       "PIT": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "A. Rodgers",
           "Pos": "QB",
           "Equipo_Prev": "PIT",
@@ -592,7 +592,7 @@
       ],
       "IND": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -608,7 +608,7 @@
           "player_key": "D_JONES"
         },
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -626,7 +626,7 @@
       ],
       "LV": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -644,7 +644,7 @@
       ],
       "DEN": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -664,7 +664,7 @@
     "by_current_team": {
       "ATL": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -682,7 +682,7 @@
       ],
       "KC": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -700,7 +700,7 @@
       ],
       "MIN": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -718,7 +718,7 @@
       ],
       "JAX": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -814,7 +814,7 @@
   "teams": {
     "ARI": {
       "team": "ARI",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Carson Beck",
       "qb1_base": "G. Minshew",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -1250,7 +1250,7 @@
     },
     "ATL": {
       "team": "ATL",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Daniel Jones",
       "qb1_base": "M. Penix Jr.",
       "qb1_status": "TRASPASO_NUEVO",
@@ -1295,7 +1295,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -1732,7 +1732,7 @@
     },
     "BAL": {
       "team": "BAL",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jacoby Brissett",
       "qb1_base": "J. Fagnano",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -2177,7 +2177,7 @@
     },
     "BUF": {
       "team": "BUF",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Josh Allen",
       "qb1_base": "J. Allen",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -2622,7 +2622,7 @@
     },
     "CAR": {
       "team": "CAR",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Bryce Young",
       "qb1_base": "B. Young",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -3085,7 +3085,7 @@
     },
     "CHI": {
       "team": "CHI",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Caleb Williams",
       "qb1_base": "C. Williams",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -3519,7 +3519,7 @@
     },
     "CIN": {
       "team": "CIN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Joe Burrow",
       "qb1_base": "J. Burrow",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -3964,7 +3964,7 @@
     },
     "CLE": {
       "team": "CLE",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Shedeur Sanders",
       "qb1_base": "S. Sanders",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -4409,7 +4409,7 @@
     },
     "DAL": {
       "team": "DAL",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Dak Prescott",
       "qb1_base": "D. Prescott",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -4854,7 +4854,7 @@
     },
     "DEN": {
       "team": "DEN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Bo Nix",
       "qb1_base": "B. Nix",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -4892,7 +4892,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -5328,7 +5328,7 @@
     },
     "DET": {
       "team": "DET",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jared Goff",
       "qb1_base": "J. Goff",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -5773,7 +5773,7 @@
     },
     "GB": {
       "team": "GB",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jordan Love",
       "qb1_base": "J. Love",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -6220,7 +6220,7 @@
     },
     "HOU": {
       "team": "HOU",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "C.J. Stroud",
       "qb1_base": "C.J. Stroud",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -6665,7 +6665,7 @@
     },
     "IND": {
       "team": "IND",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Anthony Richardson Sr.",
       "qb1_base": "D. Jones",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -6682,7 +6682,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -6698,7 +6698,7 @@
           "player_key": "D_JONES"
         },
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -7135,7 +7135,7 @@
     },
     "JAX": {
       "team": "JAX",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Trevor Lawrence",
       "qb1_base": "T. Lawrence",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -7171,7 +7171,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -7608,7 +7608,7 @@
     },
     "KC": {
       "team": "KC",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Patrick Mahomes",
       "qb1_base": "P. Mahomes",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -7635,7 +7635,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -8072,7 +8072,7 @@
     },
     "LA": {
       "team": "LA",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Matthew Stafford",
       "qb1_base": "M. Stafford",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -8506,7 +8506,7 @@
     },
     "LAC": {
       "team": "LAC",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Justin Herbert",
       "qb1_base": "J. Herbert",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -8951,7 +8951,7 @@
     },
     "LV": {
       "team": "LV",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Fernando Mendoza",
       "qb1_base": "K. Cousins",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -8997,7 +8997,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -9433,7 +9433,7 @@
     },
     "MIA": {
       "team": "MIA",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Malik Willis",
       "qb1_base": "M. Willis",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -9896,7 +9896,7 @@
     },
     "MIN": {
       "team": "MIN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Kirk Cousins",
       "qb1_base": "C. Wentz",
       "qb1_status": "TRASPASO_NUEVO",
@@ -9923,7 +9923,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -10360,7 +10360,7 @@
     },
     "NE": {
       "team": "NE",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Tommy DeVito",
       "qb1_base": "D. Maye",
       "qb1_status": "QUESTIONABLE_GTD",
@@ -10823,19 +10823,17 @@
     },
     "NO": {
       "team": "NO",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Tyler Shough",
       "qb1_base": "T. Shough",
-      "qb1_status": "RECIEN_ACTIVADO",
-      "qb1_tag": "NUEVO",
+      "qb1_status": "ACTIVO_CONFIRMADO",
+      "qb1_tag": "TITULAR OK",
       "qb1_out_or_replaced": false,
       "rb1_out": false,
       "wr1_te1_out_players": [],
       "ol_out_count": 0,
       "def_key_out_count": 0,
-      "recien_activados": [
-        "Tyler Shough (QB1)"
-      ],
+      "recien_activados": [],
       "bajas_out_doubtful": [],
       "questionable_gtd": [],
       "bajas_top3_pills": [],
@@ -10848,8 +10846,8 @@
           "pos": "QB",
           "player": "Tyler Shough",
           "backup": "Spencer Rattler",
-          "status": "RECIEN_ACTIVADO",
-          "raw_status": "Activated (Prev: OUT)",
+          "status": "ACTIVO_CONFIRMADO",
+          "raw_status": "Active",
           "canonical_key": "NO_T_SHOUGH",
           "player_key": "T_SHOUGH",
           "full_clean": "TYLER SHOUGH"
@@ -10938,8 +10936,8 @@
           "pos": "QB",
           "player": "Tyler Shough",
           "backup": "Spencer Rattler",
-          "status": "RECIEN_ACTIVADO",
-          "raw_status": "Activated (Prev: OUT)",
+          "status": "ACTIVO_CONFIRMADO",
+          "raw_status": "Active",
           "canonical_key": "NO_T_SHOUGH",
           "player_key": "T_SHOUGH",
           "full_clean": "TYLER SHOUGH"
@@ -11115,10 +11113,10 @@
           "slot": "QB1",
           "position": "QB",
           "player_name": "Tyler Shough",
-          "status": "RECIEN_ACTIVADO",
-          "raw_espn_status": "Activated (Prev: OUT)",
-          "detail": "Activated (Prev: OUT)",
-          "recien_activado": true
+          "status": "ACTIVO_CONFIRMADO",
+          "raw_espn_status": "Active",
+          "detail": "Active",
+          "recien_activado": false
         },
         {
           "slot": "RB1",
@@ -11259,7 +11257,7 @@
     },
     "NYG": {
       "team": "NYG",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "J.J. McCarthy",
       "qb1_base": "J.J. McCarthy",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -11722,7 +11720,7 @@
     },
     "NYJ": {
       "team": "NYJ",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Geno Smith",
       "qb1_base": "G. Smith",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -12176,22 +12174,21 @@
     },
     "PHI": {
       "team": "PHI",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Tanner McKee",
       "qb1_base": "J. Milton III",
       "qb1_status": "ACTIVO_CONFIRMADO",
       "qb1_tag": "TITULAR OK",
       "qb1_out_or_replaced": false,
       "rb1_out": false,
-      "wr1_te1_out_players": [
-        "Darius Cooper"
-      ],
+      "wr1_te1_out_players": [],
       "ol_out_count": 0,
       "def_key_out_count": 1,
-      "recien_activados": [],
+      "recien_activados": [
+        "Darius Cooper (WR3)"
+      ],
       "bajas_out_doubtful": [
         "Will Shipley (RB2 - OUT)",
-        "Darius Cooper (WR3 - OUT)",
         "Jonathan Jones (CB1 - OUT)"
       ],
       "questionable_gtd": [],
@@ -12203,14 +12200,6 @@
           "badge": "OUT",
           "raw_status": "Out",
           "text": "Will Shipley (RB2 - OUT)"
-        },
-        {
-          "priority": 7,
-          "player": "Darius Cooper",
-          "slot": "WR3",
-          "badge": "OUT",
-          "raw_status": "Out",
-          "text": "Darius Cooper (WR3 - OUT)"
         },
         {
           "priority": 11,
@@ -12285,8 +12274,8 @@
           "pos": "WR",
           "player": "Darius Cooper",
           "backup": "Erik Ezukanma",
-          "status": "OUT_INACTIVO",
-          "raw_status": "Out",
+          "status": "RECIEN_ACTIVADO",
+          "raw_status": "Activated (Prev: OUT)",
           "canonical_key": "PHI_D_COOPER",
           "player_key": "D_COOPER",
           "full_clean": "DARIUS COOPER"
@@ -12375,8 +12364,8 @@
           "pos": "WR",
           "player": "Darius Cooper",
           "backup": "Erik Ezukanma",
-          "status": "OUT_INACTIVO",
-          "raw_status": "Out",
+          "status": "RECIEN_ACTIVADO",
+          "raw_status": "Activated (Prev: OUT)",
           "canonical_key": "PHI_D_COOPER",
           "player_key": "D_COOPER",
           "full_clean": "DARIUS COOPER"
@@ -12451,7 +12440,7 @@
           "slot": "RT",
           "pos": "RT",
           "player": "Markel Bell",
-          "backup": "John Ojukwu",
+          "backup": "Lane Johnson",
           "status": "ACTIVO_CONFIRMADO",
           "raw_status": "Active",
           "canonical_key": "PHI_M_BELL",
@@ -12542,10 +12531,10 @@
           "slot": "WR3",
           "position": "WR",
           "player_name": "Darius Cooper",
-          "status": "OUT_INACTIVO",
-          "raw_espn_status": "Out",
-          "detail": "Out",
-          "recien_activado": false
+          "status": "RECIEN_ACTIVADO",
+          "raw_espn_status": "Activated (Prev: OUT)",
+          "detail": "Activated (Prev: OUT)",
+          "recien_activado": true
         },
         {
           "slot": "TE1",
@@ -12641,7 +12630,7 @@
     },
     "PIT": {
       "team": "PIT",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Will Howard",
       "qb1_base": "A. Rodgers",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -12669,7 +12658,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "A. Rodgers",
           "Pos": "QB",
           "Equipo_Prev": "PIT",
@@ -13105,7 +13094,7 @@
     },
     "SEA": {
       "team": "SEA",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Sam Darnold",
       "qb1_base": "D. Lock",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -13550,7 +13539,7 @@
     },
     "SF": {
       "team": "SF",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Brock Purdy",
       "qb1_base": "B. Purdy",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -14013,7 +14002,7 @@
     },
     "TB": {
       "team": "TB",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Baker Mayfield",
       "qb1_base": "B. Mayfield",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -14458,7 +14447,7 @@
     },
     "TEN": {
       "team": "TEN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Cam Ward",
       "qb1_base": "C. Ward",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -14903,7 +14892,7 @@
     },
     "WAS": {
       "team": "WAS",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jayden Daniels",
       "qb1_base": "J. Daniels",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -15361,7 +15350,7 @@
   "equipos": {
     "ARI": {
       "team": "ARI",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Carson Beck",
       "qb1_base": "G. Minshew",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -15797,7 +15786,7 @@
     },
     "ATL": {
       "team": "ATL",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Daniel Jones",
       "qb1_base": "M. Penix Jr.",
       "qb1_status": "TRASPASO_NUEVO",
@@ -15842,7 +15831,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -16279,7 +16268,7 @@
     },
     "BAL": {
       "team": "BAL",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jacoby Brissett",
       "qb1_base": "J. Fagnano",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -16724,7 +16713,7 @@
     },
     "BUF": {
       "team": "BUF",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Josh Allen",
       "qb1_base": "J. Allen",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -17169,7 +17158,7 @@
     },
     "CAR": {
       "team": "CAR",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Bryce Young",
       "qb1_base": "B. Young",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -17632,7 +17621,7 @@
     },
     "CHI": {
       "team": "CHI",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Caleb Williams",
       "qb1_base": "C. Williams",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -18066,7 +18055,7 @@
     },
     "CIN": {
       "team": "CIN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Joe Burrow",
       "qb1_base": "J. Burrow",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -18511,7 +18500,7 @@
     },
     "CLE": {
       "team": "CLE",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Shedeur Sanders",
       "qb1_base": "S. Sanders",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -18956,7 +18945,7 @@
     },
     "DAL": {
       "team": "DAL",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Dak Prescott",
       "qb1_base": "D. Prescott",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -19401,7 +19390,7 @@
     },
     "DEN": {
       "team": "DEN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Bo Nix",
       "qb1_base": "B. Nix",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -19439,7 +19428,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -19875,7 +19864,7 @@
     },
     "DET": {
       "team": "DET",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jared Goff",
       "qb1_base": "J. Goff",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -20320,7 +20309,7 @@
     },
     "GB": {
       "team": "GB",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jordan Love",
       "qb1_base": "J. Love",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -20767,7 +20756,7 @@
     },
     "HOU": {
       "team": "HOU",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "C.J. Stroud",
       "qb1_base": "C.J. Stroud",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -21212,7 +21201,7 @@
     },
     "IND": {
       "team": "IND",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Anthony Richardson Sr.",
       "qb1_base": "D. Jones",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -21229,7 +21218,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "D. Jones",
           "Pos": "QB",
           "Equipo_Prev": "IND",
@@ -21245,7 +21234,7 @@
           "player_key": "D_JONES"
         },
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -21682,7 +21671,7 @@
     },
     "JAX": {
       "team": "JAX",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Trevor Lawrence",
       "qb1_base": "T. Lawrence",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -21718,7 +21707,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J.K. Dobbins",
           "Pos": "RB",
           "Equipo_Prev": "DEN",
@@ -22155,7 +22144,7 @@
     },
     "KC": {
       "team": "KC",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Patrick Mahomes",
       "qb1_base": "P. Mahomes",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -22182,7 +22171,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "J. Downs",
           "Pos": "WR",
           "Equipo_Prev": "IND",
@@ -22619,7 +22608,7 @@
     },
     "LA": {
       "team": "LA",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Matthew Stafford",
       "qb1_base": "M. Stafford",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -23053,7 +23042,7 @@
     },
     "LAC": {
       "team": "LAC",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Justin Herbert",
       "qb1_base": "J. Herbert",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -23498,7 +23487,7 @@
     },
     "LV": {
       "team": "LV",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Fernando Mendoza",
       "qb1_base": "K. Cousins",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -23544,7 +23533,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -23980,7 +23969,7 @@
     },
     "MIA": {
       "team": "MIA",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Malik Willis",
       "qb1_base": "M. Willis",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -24443,7 +24432,7 @@
     },
     "MIN": {
       "team": "MIN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Kirk Cousins",
       "qb1_base": "C. Wentz",
       "qb1_status": "TRASPASO_NUEVO",
@@ -24470,7 +24459,7 @@
       ],
       "traspasos_altas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "K. Cousins",
           "Pos": "QB",
           "Equipo_Prev": "LV",
@@ -24907,7 +24896,7 @@
     },
     "NE": {
       "team": "NE",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Tommy DeVito",
       "qb1_base": "D. Maye",
       "qb1_status": "QUESTIONABLE_GTD",
@@ -25370,19 +25359,17 @@
     },
     "NO": {
       "team": "NO",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Tyler Shough",
       "qb1_base": "T. Shough",
-      "qb1_status": "RECIEN_ACTIVADO",
-      "qb1_tag": "NUEVO",
+      "qb1_status": "ACTIVO_CONFIRMADO",
+      "qb1_tag": "TITULAR OK",
       "qb1_out_or_replaced": false,
       "rb1_out": false,
       "wr1_te1_out_players": [],
       "ol_out_count": 0,
       "def_key_out_count": 0,
-      "recien_activados": [
-        "Tyler Shough (QB1)"
-      ],
+      "recien_activados": [],
       "bajas_out_doubtful": [],
       "questionable_gtd": [],
       "bajas_top3_pills": [],
@@ -25395,8 +25382,8 @@
           "pos": "QB",
           "player": "Tyler Shough",
           "backup": "Spencer Rattler",
-          "status": "RECIEN_ACTIVADO",
-          "raw_status": "Activated (Prev: OUT)",
+          "status": "ACTIVO_CONFIRMADO",
+          "raw_status": "Active",
           "canonical_key": "NO_T_SHOUGH",
           "player_key": "T_SHOUGH",
           "full_clean": "TYLER SHOUGH"
@@ -25485,8 +25472,8 @@
           "pos": "QB",
           "player": "Tyler Shough",
           "backup": "Spencer Rattler",
-          "status": "RECIEN_ACTIVADO",
-          "raw_status": "Activated (Prev: OUT)",
+          "status": "ACTIVO_CONFIRMADO",
+          "raw_status": "Active",
           "canonical_key": "NO_T_SHOUGH",
           "player_key": "T_SHOUGH",
           "full_clean": "TYLER SHOUGH"
@@ -25662,10 +25649,10 @@
           "slot": "QB1",
           "position": "QB",
           "player_name": "Tyler Shough",
-          "status": "RECIEN_ACTIVADO",
-          "raw_espn_status": "Activated (Prev: OUT)",
-          "detail": "Activated (Prev: OUT)",
-          "recien_activado": true
+          "status": "ACTIVO_CONFIRMADO",
+          "raw_espn_status": "Active",
+          "detail": "Active",
+          "recien_activado": false
         },
         {
           "slot": "RB1",
@@ -25806,7 +25793,7 @@
     },
     "NYG": {
       "team": "NYG",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "J.J. McCarthy",
       "qb1_base": "J.J. McCarthy",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -26269,7 +26256,7 @@
     },
     "NYJ": {
       "team": "NYJ",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Geno Smith",
       "qb1_base": "G. Smith",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -26723,22 +26710,21 @@
     },
     "PHI": {
       "team": "PHI",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Tanner McKee",
       "qb1_base": "J. Milton III",
       "qb1_status": "ACTIVO_CONFIRMADO",
       "qb1_tag": "TITULAR OK",
       "qb1_out_or_replaced": false,
       "rb1_out": false,
-      "wr1_te1_out_players": [
-        "Darius Cooper"
-      ],
+      "wr1_te1_out_players": [],
       "ol_out_count": 0,
       "def_key_out_count": 1,
-      "recien_activados": [],
+      "recien_activados": [
+        "Darius Cooper (WR3)"
+      ],
       "bajas_out_doubtful": [
         "Will Shipley (RB2 - OUT)",
-        "Darius Cooper (WR3 - OUT)",
         "Jonathan Jones (CB1 - OUT)"
       ],
       "questionable_gtd": [],
@@ -26750,14 +26736,6 @@
           "badge": "OUT",
           "raw_status": "Out",
           "text": "Will Shipley (RB2 - OUT)"
-        },
-        {
-          "priority": 7,
-          "player": "Darius Cooper",
-          "slot": "WR3",
-          "badge": "OUT",
-          "raw_status": "Out",
-          "text": "Darius Cooper (WR3 - OUT)"
         },
         {
           "priority": 11,
@@ -26832,8 +26810,8 @@
           "pos": "WR",
           "player": "Darius Cooper",
           "backup": "Erik Ezukanma",
-          "status": "OUT_INACTIVO",
-          "raw_status": "Out",
+          "status": "RECIEN_ACTIVADO",
+          "raw_status": "Activated (Prev: OUT)",
           "canonical_key": "PHI_D_COOPER",
           "player_key": "D_COOPER",
           "full_clean": "DARIUS COOPER"
@@ -26922,8 +26900,8 @@
           "pos": "WR",
           "player": "Darius Cooper",
           "backup": "Erik Ezukanma",
-          "status": "OUT_INACTIVO",
-          "raw_status": "Out",
+          "status": "RECIEN_ACTIVADO",
+          "raw_status": "Activated (Prev: OUT)",
           "canonical_key": "PHI_D_COOPER",
           "player_key": "D_COOPER",
           "full_clean": "DARIUS COOPER"
@@ -26998,7 +26976,7 @@
           "slot": "RT",
           "pos": "RT",
           "player": "Markel Bell",
-          "backup": "John Ojukwu",
+          "backup": "Lane Johnson",
           "status": "ACTIVO_CONFIRMADO",
           "raw_status": "Active",
           "canonical_key": "PHI_M_BELL",
@@ -27089,10 +27067,10 @@
           "slot": "WR3",
           "position": "WR",
           "player_name": "Darius Cooper",
-          "status": "OUT_INACTIVO",
-          "raw_espn_status": "Out",
-          "detail": "Out",
-          "recien_activado": false
+          "status": "RECIEN_ACTIVADO",
+          "raw_espn_status": "Activated (Prev: OUT)",
+          "detail": "Activated (Prev: OUT)",
+          "recien_activado": true
         },
         {
           "slot": "TE1",
@@ -27188,7 +27166,7 @@
     },
     "PIT": {
       "team": "PIT",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Will Howard",
       "qb1_base": "A. Rodgers",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -27216,7 +27194,7 @@
       "traspasos_altas": [],
       "traspasos_bajas": [
         {
-          "Timestamp_CST": "2026-12-24 19:02:02 CST",
+          "Timestamp_CST": "2026-12-24 20:43:15 CST",
           "Player": "A. Rodgers",
           "Pos": "QB",
           "Equipo_Prev": "PIT",
@@ -27652,7 +27630,7 @@
     },
     "SEA": {
       "team": "SEA",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Sam Darnold",
       "qb1_base": "D. Lock",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -28097,7 +28075,7 @@
     },
     "SF": {
       "team": "SF",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Brock Purdy",
       "qb1_base": "B. Purdy",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -28560,7 +28538,7 @@
     },
     "TB": {
       "team": "TB",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Baker Mayfield",
       "qb1_base": "B. Mayfield",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -29005,7 +28983,7 @@
     },
     "TEN": {
       "team": "TEN",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Cam Ward",
       "qb1_base": "C. Ward",
       "qb1_status": "ACTIVO_CONFIRMADO",
@@ -29450,7 +29428,7 @@
     },
     "WAS": {
       "team": "WAS",
-      "timestamp_cst": "2026-12-24 19:02:02 CST",
+      "timestamp_cst": "2026-12-24 20:43:15 CST",
       "qb1_name": "Jayden Daniels",
       "qb1_base": "J. Daniels",
       "qb1_status": "ACTIVO_CONFIRMADO",
