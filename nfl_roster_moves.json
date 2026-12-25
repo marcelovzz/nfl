@@ -1,10 +1,10 @@
 {
-  "timestamp_cst": "2026-12-22 12:51:59 CST",
+  "timestamp_cst": "2026-12-24 19:02:02 CST",
   "new_team_adaptation_factor": 0.85,
   "total_moves": 5,
   "moves": [
     {
-      "Timestamp_CST": "2026-12-22 12:51:59 CST",
+      "Timestamp_CST": "2026-12-24 19:02:02 CST",
       "Player": "A. Rodgers",
       "Pos": "QB",
       "Equipo_Prev": "PIT",
@@ -20,7 +20,7 @@
       "player_key": "A_RODGERS"
     },
     {
-      "Timestamp_CST": "2026-12-22 12:51:59 CST",
+      "Timestamp_CST": "2026-12-24 19:02:02 CST",
       "Player": "D. Jones",
       "Pos": "QB",
       "Equipo_Prev": "IND",
@@ -36,7 +36,7 @@
       "player_key": "D_JONES"
     },
     {
-      "Timestamp_CST": "2026-12-22 12:51:59 CST",
+      "Timestamp_CST": "2026-12-24 19:02:02 CST",
       "Player": "J. Downs",
       "Pos": "WR",
       "Equipo_Prev": "IND",
@@ -52,7 +52,7 @@
       "player_key": "J_DOWNS"
     },
     {
-      "Timestamp_CST": "2026-12-22 12:51:59 CST",
+      "Timestamp_CST": "2026-12-24 19:02:02 CST",
       "Player": "K. Cousins",
       "Pos": "QB",
       "Equipo_Prev": "LV",
@@ -68,7 +68,7 @@
       "player_key": "K_COUSINS"
     },
     {
-      "Timestamp_CST": "2026-12-22 12:51:59 CST",
+      "Timestamp_CST": "2026-12-24 19:02:02 CST",
       "Player": "J.K. Dobbins",
       "Pos": "RB",
       "Equipo_Prev": "DEN",
@@ -87,7 +87,7 @@
   "by_prev_team": {
     "PIT": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "A. Rodgers",
         "Pos": "QB",
         "Equipo_Prev": "PIT",
@@ -105,7 +105,7 @@
     ],
     "IND": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -121,7 +121,7 @@
         "player_key": "D_JONES"
       },
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -139,7 +139,7 @@
     ],
     "LV": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -157,7 +157,7 @@
     ],
     "DEN": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -177,7 +177,7 @@
   "by_current_team": {
     "ATL": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "D. Jones",
         "Pos": "QB",
         "Equipo_Prev": "IND",
@@ -195,7 +195,7 @@
     ],
     "KC": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "J. Downs",
         "Pos": "WR",
         "Equipo_Prev": "IND",
@@ -213,7 +213,7 @@
     ],
     "MIN": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "K. Cousins",
         "Pos": "QB",
         "Equipo_Prev": "LV",
@@ -231,7 +231,7 @@
     ],
     "JAX": [
       {
-        "Timestamp_CST": "2026-12-22 12:51:59 CST",
+        "Timestamp_CST": "2026-12-24 19:02:02 CST",
         "Player": "J.K. Dobbins",
         "Pos": "RB",
         "Equipo_Prev": "DEN",
@@ -261,7 +261,9 @@
       "Baja: J.K. Dobbins (RB -> JAX)"
     ],
     "DET": [],
-    "GB": [],
+    "GB": [
+      "CORTE_FA: Signed DT Mazi Smith to the active roster. Activated DT Warren Brinson ..."
+    ],
     "TEN": [],
     "IND": [
       "Baja: D. Jones (QB -> ATL)",
@@ -281,11 +283,11 @@
     "NE": [],
     "NO": [],
     "NYG": [],
-    "NYJ": [
-      "FIRMA_ALTA: Activated LB Marcelino McCrary-Ball and OL Max Mitchell from injured re..."
-    ],
+    "NYJ": [],
     "PHI": [],
-    "ARI": [],
+    "ARI": [
+      "FIRMA_ALTA: Activated RB Jeremiyah Love from injured reserve."
+    ],
     "PIT": [
       "Baja: A. Rodgers (QB -> FA)"
     ],
@@ -303,22 +305,22 @@
   },
   "recent_espn_transactions": [
     {
-      "team": "WAS",
-      "date": "2026-12-21T08:00Z",
-      "type": "FIRMA_ALTA",
-      "description": "Placed K Drew Stevens on injured reserve. Claimed K Riley Patterson off waivers from Baltimore."
-    },
-    {
-      "team": "CAR",
-      "date": "2026-12-21T08:00Z",
+      "team": "GB",
+      "date": "2026-12-24T08:00Z",
       "type": "CORTE_FA",
-      "description": "Waived OLB Ja'Markis Weston."
+      "description": "Signed DT Mazi Smith to the active roster. Activated DT Warren Brinson from injured reserve. Released DT Jonathan Ford."
     },
     {
-      "team": "NYJ",
-      "date": "2026-12-19T08:00Z",
+      "team": "IND",
+      "date": "2026-12-24T08:00Z",
+      "type": "CORTE_FA",
+      "description": "Waived DT Jerry Tillery."
+    },
+    {
+      "team": "ARI",
+      "date": "2026-12-24T08:00Z",
       "type": "FIRMA_ALTA",
-      "description": "Activated LB Marcelino McCrary-Ball and OL Max Mitchell from injured reserve."
+      "description": "Activated RB Jeremiyah Love from injured reserve."
     }
   ]
 }
